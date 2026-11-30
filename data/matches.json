@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T10:10:13.204049+00:00",
+  "updated_at": "2026-11-30T23:30:18.660381+00:00",
   "count": 37,
   "items": [
     {
@@ -7,8 +7,8 @@
       "league": "Football",
       "name": "Getafe at Espanyol",
       "date": "2026-11-30T20:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Espanyol",
@@ -30,20 +30,20 @@
       "league": "Football",
       "name": "Atalanta at Lecce",
       "date": "2026-11-30T17:30Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Lecce",
           "short": "Lecce",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Atalanta",
           "short": "Atalanta",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
-          "score": "0"
+          "score": "2"
         }
       ],
       "venue": "Via Del Mare"
@@ -53,8 +53,8 @@
       "league": "Football",
       "name": "AC Milan at Cagliari",
       "date": "2026-11-30T19:45Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Cagliari",
@@ -66,7 +66,7 @@
           "name": "AC Milan",
           "short": "Milan",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Unipol Domus"
@@ -76,20 +76,20 @@
       "league": "Football",
       "name": "Luxembourg at Cyprus",
       "date": "2026-11-30T09:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Cyprus",
           "short": "Cyprus",
           "logo": "https://a.espncdn.com/i/teamlogos/countries/500/cyp.png",
-          "score": "0"
+          "score": "3"
         },
         {
           "name": "Luxembourg",
           "short": "Luxembourg",
           "logo": "https://a.espncdn.com/i/teamlogos/countries/500/lux.png",
-          "score": "0"
+          "score": "2"
         }
       ],
       "venue": "Stadio Dasaki Achnas"
@@ -99,8 +99,8 @@
       "league": "Football",
       "name": "Russia  at Tunisia",
       "date": "2026-11-30T14:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Tunisia",
@@ -112,7 +112,7 @@
           "name": "Russia ",
           "short": "Russia",
           "logo": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png",
-          "score": "0"
+          "score": "5"
         }
       ],
       "venue": "Stade Mustapha Ben Jannet"
@@ -122,8 +122,8 @@
       "league": "Football",
       "name": "Nigeria at Algeria",
       "date": "2026-11-30T17:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Algeria",
@@ -135,7 +135,7 @@
           "name": "Nigeria",
           "short": "Nigeria",
           "logo": "https://a.espncdn.com/i/teamlogos/countries/500/nga.png",
-          "score": "0"
+          "score": "2"
         }
       ],
       "venue": "Stade du 5 Juillet"
@@ -168,14 +168,14 @@
       "league": "Football",
       "name": "FC Famalicao at Benfica",
       "date": "2026-11-30T20:15Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Benfica",
           "short": "Benfica",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
-          "score": "0"
+          "score": "4"
         },
         {
           "name": "FC Famalicao",
@@ -191,20 +191,20 @@
       "league": "Football",
       "name": "Braga at Casa Pia",
       "date": "2026-11-30T20:15Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Casa Pia",
           "short": "Casa Pia",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21581.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Braga",
           "short": "Braga",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Estádio Municipal de Rio Maior"
@@ -214,8 +214,8 @@
       "league": "Football",
       "name": "Trabzonspor at Goztepe",
       "date": "2026-11-30T16:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Goztepe",
@@ -227,7 +227,7 @@
           "name": "Trabzonspor",
           "short": "Trabzonspor",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Göztepe Gürsel Aksel Stadi"
@@ -237,20 +237,20 @@
       "league": "Football",
       "name": "Galatasaray at Besiktas",
       "date": "2026-11-30T18:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Besiktas",
           "short": "Besiktas",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Galatasaray",
           "short": "Galatasaray",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Vodafone Park"
@@ -260,8 +260,8 @@
       "league": "Football",
       "name": "Spartak Moscow at Fakel Voronezh",
       "date": "2026-11-30T16:30Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Fakel Voronezh",
@@ -283,20 +283,20 @@
       "league": "Football",
       "name": "RC Celta Fortuna at Real Oviedo",
       "date": "2026-11-30T19:30Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Real Oviedo",
           "short": "Real Oviedo",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/92.png",
-          "score": "0"
+          "score": "2"
         },
         {
           "name": "RC Celta Fortuna",
           "short": "Celta Fortuna",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131858.png",
-          "score": "0"
+          "score": "2"
         }
       ],
       "venue": "Estadio Carlos Tartiere"
@@ -306,20 +306,20 @@
       "league": "Football",
       "name": "US Avellino at Catanzaro",
       "date": "2026-11-30T19:30Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Catanzaro",
           "short": "Catanzaro",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3257.png",
-          "score": "0"
+          "score": "2"
         },
         {
           "name": "US Avellino",
           "short": "Avellino",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4055.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Stadio Nicola Ceravolo"
@@ -329,20 +329,20 @@
       "league": "Football",
       "name": "Uruguay U17 at Croatia U17",
       "date": "2026-11-30T12:30Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT-Pens",
       "teams": [
         {
           "name": "Croatia U17",
           "short": "Croatia",
           "logo": "https://a.espncdn.com/i/teamlogos/countries/500/cro.png",
-          "score": "0"
+          "score": "2"
         },
         {
           "name": "Uruguay U17",
           "short": "Uruguay",
           "logo": "https://a.espncdn.com/i/teamlogos/countries/500/uru.png",
-          "score": "0"
+          "score": "2"
         }
       ],
       "venue": "Aspire Zone Pitch 9"
@@ -352,14 +352,14 @@
       "league": "Football",
       "name": "Tajikistan U17 at Italy U17",
       "date": "2026-11-30T12:30Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Italy U17",
           "short": "Italy",
           "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png",
-          "score": "0"
+          "score": "3"
         },
         {
           "name": "Tajikistan U17",
@@ -375,14 +375,14 @@
       "league": "Football",
       "name": "Mozambique U17 at Brazil U17",
       "date": "2026-11-30T13:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Brazil U17",
           "short": "Brazil",
           "logo": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
-          "score": "0"
+          "score": "5"
         },
         {
           "name": "Mozambique U17",
@@ -398,14 +398,14 @@
       "league": "Football",
       "name": "Saudi Arabia U17 at Belgium U17",
       "date": "2026-11-30T13:30Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Belgium U17",
           "short": "Belgium",
           "logo": "https://a.espncdn.com/i/teamlogos/countries/500/bel.png",
-          "score": "0"
+          "score": "2"
         },
         {
           "name": "Saudi Arabia U17",
@@ -421,8 +421,8 @@
       "league": "Football",
       "name": "Ivory Coast U17 at Republic of Ireland U17",
       "date": "2026-11-30T14:30Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT-Pens",
       "teams": [
         {
           "name": "Republic of Ireland U17",
@@ -444,20 +444,20 @@
       "league": "Football",
       "name": "Argentina U17 at Mexico U17",
       "date": "2026-11-30T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Mexico U17",
           "short": "Mexico",
           "logo": "https://a.espncdn.com/i/teamlogos/countries/500/mex.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Argentina U17",
           "short": "Argentina",
           "logo": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png",
-          "score": "0"
+          "score": "4"
         }
       ],
       "venue": "Aspire Zone Pitch 2"
@@ -467,20 +467,20 @@
       "league": "Football",
       "name": "Morocco U17 at Chile U17",
       "date": "2026-11-30T15:30Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Chile U17",
           "short": "Chile ",
           "logo": "https://a.espncdn.com/i/teamlogos/countries/500/chi.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Morocco U17",
           "short": "Morocco",
           "logo": "https://a.espncdn.com/i/teamlogos/countries/500/mar.png",
-          "score": "0"
+          "score": "4"
         }
       ],
       "venue": "Aspire Zone Pitch 7"
@@ -490,20 +490,20 @@
       "league": "Football",
       "name": "Uzbekistan U17 at Spain U17",
       "date": "2026-11-30T15:30Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Spain U17",
           "short": "Spain ",
           "logo": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png",
-          "score": "0"
+          "score": "4"
         },
         {
           "name": "Uzbekistan U17",
           "short": "Uzbekistan",
           "logo": "https://a.espncdn.com/i/teamlogos/countries/500/uzb.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Aspire Zone Pitch 8"
@@ -513,20 +513,20 @@
       "league": "Football",
       "name": "FC Nordsjælland at Odense Boldklub",
       "date": "2026-11-30T18:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Odense Boldklub",
           "short": "Odense",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11550.png",
-          "score": "0"
+          "score": "2"
         },
         {
           "name": "FC Nordsjælland",
           "short": "Nordsjælland",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3101.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Nature Energy Park"
@@ -536,14 +536,14 @@
       "league": "Football",
       "name": "Hamarkameratene at Lillestrom",
       "date": "2026-11-30T18:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Lillestrom",
           "short": "Lillestrom",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/987.png",
-          "score": "0"
+          "score": "2"
         },
         {
           "name": "Hamarkameratene",
@@ -559,20 +559,20 @@
       "league": "Football",
       "name": "Técnico Universitario at Mushuc Runa",
       "date": "2026-11-30T20:30Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Mushuc Runa",
           "short": "Mushuc Runa",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17176.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Técnico Universitario",
           "short": "Tecnico U.",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9292.png",
-          "score": "0"
+          "score": "3"
         }
       ],
       "venue": "Estadio COAC Mushuc Runa"
@@ -582,14 +582,14 @@
       "league": "Football",
       "name": "Punjab FC at NorthEast United FC",
       "date": "2026-11-30T14:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "NorthEast United FC",
           "short": "NorthEast",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18004.png",
-          "score": "0"
+          "score": "3"
         },
         {
           "name": "Punjab FC",
@@ -605,20 +605,20 @@
       "league": "Football",
       "name": "Gokulam Kerala FC at Sreenidi Deccan FC",
       "date": "2026-11-30T10:30Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Sreenidi Deccan FC",
           "short": "Sreenidi",
           "logo": "",
-          "score": "0"
+          "score": "2"
         },
         {
           "name": "Gokulam Kerala FC",
           "short": "Gokulam",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18896.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Deccan Arena"
@@ -628,20 +628,20 @@
       "league": "Football",
       "name": "Dempo Sports Club at Nagaland United SC",
       "date": "2026-11-30T13:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Nagaland United SC",
           "short": "Nagaland",
           "logo": "",
-          "score": "0"
+          "score": "3"
         },
         {
           "name": "Dempo Sports Club",
           "short": "Dempo SC",
           "logo": "",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Chümoukedima Football Stadium"
@@ -674,8 +674,8 @@
       "league": "Football",
       "name": "Duke at Virginia",
       "date": "2026-11-30T21:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Virginia",
@@ -687,7 +687,7 @@
           "name": "Duke",
           "short": "Duke",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Klockner Stadium"
@@ -697,14 +697,14 @@
       "league": "Football",
       "name": "Kansas at Michigan State",
       "date": "2026-11-30T23:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "20'",
       "teams": [
         {
           "name": "Michigan State",
           "short": "Michigan St",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Kansas",
@@ -720,20 +720,20 @@
       "league": "Football",
       "name": "Stanford at North Carolina",
       "date": "2026-11-30T23:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "21'",
       "teams": [
         {
           "name": "North Carolina",
           "short": "North Carolina",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/153.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Stanford",
           "short": "Stanford",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/24.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Dorrance Field"
@@ -743,20 +743,20 @@
       "league": "Football",
       "name": "Utah State at Notre Dame",
       "date": "2026-11-30T23:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "22'",
       "teams": [
         {
           "name": "Notre Dame",
           "short": "Notre Dame",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Utah State",
           "short": "Utah State",
           "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/328.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Alumni Stadium"
@@ -766,8 +766,8 @@
       "league": "Football",
       "name": "Purdue at Ohio State",
       "date": "2026-11-30T23:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "22'",
       "teams": [
         {
           "name": "Ohio State",
@@ -789,8 +789,8 @@
       "league": "Football",
       "name": "Texas Tech at Wake Forest",
       "date": "2026-11-30T23:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "22'",
       "teams": [
         {
           "name": "Wake Forest",
