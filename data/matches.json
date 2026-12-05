@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T00:29:57.148574+00:00",
+  "updated_at": "2026-12-05T08:18:55.059065+00:00",
   "count": 100,
   "items": [
     {
@@ -1479,20 +1479,20 @@
       "league": "Football",
       "name": "Brazil at Japan",
       "date": "2026-12-05T06:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Japan",
           "short": "Japan",
           "logo": "https://a.espncdn.com/i/teamlogos/countries/500/jpn.png",
-          "score": "0"
+          "score": "4"
         },
         {
           "name": "Brazil",
           "short": "Brazil",
           "logo": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
-          "score": "0"
+          "score": "3"
         }
       ],
       "venue": "City Light Stadium"
@@ -1546,15 +1546,15 @@
     {
       "id": "401937674",
       "league": "Football",
-      "name": "Bangladesh at TBD Home",
+      "name": "Bangladesh at Singapore",
       "date": "2026-12-05T11:30Z",
       "state": "pre",
       "status": "Scheduled",
       "teams": [
         {
-          "name": "TBD Home",
-          "short": "TBD Home",
-          "logo": "",
+          "name": "Singapore",
+          "short": "Singapore",
+          "logo": "https://a.espncdn.com/i/teamlogos/countries/500/sin.png",
           "score": "0"
         },
         {
