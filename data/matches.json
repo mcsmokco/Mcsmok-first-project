@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T02:44:10.817042+00:00",
+  "updated_at": "2026-12-08T13:52:22.101614+00:00",
   "count": 57,
   "items": [
     {
@@ -398,20 +398,20 @@
       "league": "Football",
       "name": "Alavés at Athletic Club",
       "date": "2026-12-08T11:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Athletic Club",
           "short": "Athletic ",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21372.png",
-          "score": "0"
+          "score": "2"
         },
         {
           "name": "Alavés",
           "short": "Alavés",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21378.png",
-          "score": "0"
+          "score": "2"
         }
       ],
       "venue": "San Mamés"
@@ -421,20 +421,20 @@
       "league": "Football",
       "name": "Valencia at FC Badalona",
       "date": "2026-12-08T12:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "90'+2'",
       "teams": [
         {
           "name": "FC Badalona",
           "short": "Badalona",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21149.png",
-          "score": "0"
+          "score": "3"
         },
         {
           "name": "Valencia",
           "short": "Valencia",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21374.png",
-          "score": "0"
+          "score": "2"
         }
       ],
       "venue": "Nou Municipal de Palamós"
@@ -605,20 +605,20 @@
       "league": "Football",
       "name": "Padova at Benevento",
       "date": "2026-12-08T11:30Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Benevento",
           "short": "Benevento",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4059.png",
-          "score": "0"
+          "score": "3"
         },
         {
           "name": "Padova",
           "short": "Padova",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3952.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Stadio Ciro Vigorito"
@@ -1226,14 +1226,14 @@
       "league": "Football",
       "name": "Rajasthan United FC at Dempo Sports Club",
       "date": "2026-12-08T10:30Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Dempo Sports Club",
           "short": "Dempo SC",
           "logo": "",
-          "score": "0"
+          "score": "3"
         },
         {
           "name": "Rajasthan United FC",
@@ -1249,8 +1249,8 @@
       "league": "Football",
       "name": "Real Kashmir at Gokulam Kerala FC",
       "date": "2026-12-08T13:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "HT",
       "teams": [
         {
           "name": "Gokulam Kerala FC",
@@ -1262,7 +1262,7 @@
           "name": "Real Kashmir",
           "short": "Real Kashmir",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19341.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "EMS Stadium"
