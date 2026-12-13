@@ -1,2306 +1,2306 @@
 {
-  "updated_at": "2026-12-12T17:07:59.557554+00:00",
+  "updated_at": "2026-12-13T06:58:51.065816+00:00",
   "count": 100,
   "items": [
     {
-      "id": "401879206",
+      "id": "401878746",
       "league": "Football",
-      "name": "Brentford at Fulham",
-      "date": "2026-12-12T15:00Z",
-      "state": "post",
-      "status": "FT",
+      "name": "AFC Bournemouth at Arsenal",
+      "date": "2026-12-13T14:00Z",
+      "state": "pre",
+      "status": "Scheduled",
       "teams": [
         {
-          "name": "Fulham",
-          "short": "Fulham",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+          "name": "Arsenal",
+          "short": "Arsenal",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "score": "0"
         },
         {
-          "name": "Brentford",
-          "short": "Brentford",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-          "score": "2"
+          "name": "AFC Bournemouth",
+          "short": "Bournemouth",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+          "score": "0"
         }
       ],
-      "venue": "Craven Cottage"
+      "venue": "Emirates Stadium"
     },
     {
-      "id": "401878744",
+      "id": "401878745",
       "league": "Football",
-      "name": "Newcastle United at Ipswich Town",
-      "date": "2026-12-12T15:00Z",
-      "state": "post",
-      "status": "FT",
+      "name": "Everton at Brighton & Hove Albion",
+      "date": "2026-12-13T14:00Z",
+      "state": "pre",
+      "status": "Scheduled",
       "teams": [
         {
-          "name": "Ipswich Town",
-          "short": "Ipswich",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+          "name": "Brighton & Hove Albion",
+          "short": "Brighton",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
           "score": "0"
         },
         {
-          "name": "Newcastle United",
-          "short": "Newcastle",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-          "score": "3"
+          "name": "Everton",
+          "short": "Everton",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+          "score": "0"
         }
       ],
-      "venue": "Portman Road"
+      "venue": "American Express Stadium"
     },
     {
-      "id": "401878743",
+      "id": "401878741",
       "league": "Football",
-      "name": "Leeds United at Liverpool",
-      "date": "2026-12-12T15:00Z",
-      "state": "post",
-      "status": "FT",
+      "name": "Nottingham Forest at Sunderland",
+      "date": "2026-12-13T14:00Z",
+      "state": "pre",
+      "status": "Scheduled",
       "teams": [
+        {
+          "name": "Sunderland",
+          "short": "Sunderland",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+          "score": "0"
+        },
+        {
+          "name": "Nottingham Forest",
+          "short": "Nottm Forest",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Stadium of Light"
+    },
+    {
+      "id": "401879208",
+      "league": "Football",
+      "name": "Aston Villa at Coventry City",
+      "date": "2026-12-13T16:30Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Coventry City",
+          "short": "Coventry",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+          "score": "0"
+        },
+        {
+          "name": "Aston Villa",
+          "short": "Aston Villa",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Coventry Building Society Arena"
+    },
+    {
+      "id": "401879207",
+      "league": "Football",
+      "name": "Manchester United at Crystal Palace",
+      "date": "2026-12-13T19:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Crystal Palace",
+          "short": "C Palace",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+          "score": "0"
+        },
+        {
+          "name": "Manchester United",
+          "short": "Man Utd",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Selhurst Park"
+    },
+    {
+      "id": "401882776",
+      "league": "Football",
+      "name": "Valencia at Atlético Madrid",
+      "date": "2026-12-13T13:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Atlético Madrid",
+          "short": "Atlético",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+          "score": "0"
+        },
+        {
+          "name": "Valencia",
+          "short": "Valencia",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Riyadh Air Metropolitano"
+    },
+    {
+      "id": "401882774",
+      "league": "Football",
+      "name": "Athletic Club at Deportivo",
+      "date": "2026-12-13T15:15Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Deportivo",
+          "short": "Deportivo",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+          "score": "0"
+        },
+        {
+          "name": "Athletic Club",
+          "short": "Athletic",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Riazor"
+    },
+    {
+      "id": "401882768",
+      "league": "Football",
+      "name": "Getafe at Real Sociedad",
+      "date": "2026-12-13T17:30Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Real Sociedad",
+          "short": "Real Sociedad",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+          "score": "0"
+        },
+        {
+          "name": "Getafe",
+          "short": "Getafe",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Reale Arena"
+    },
+    {
+      "id": "401882769",
+      "league": "Football",
+      "name": "Osasuna at Real Madrid",
+      "date": "2026-12-13T20:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Real Madrid",
+          "short": "Real Madrid",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+          "score": "0"
+        },
+        {
+          "name": "Osasuna",
+          "short": "Osasuna",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Santiago Bernabéu"
+    },
+    {
+      "id": "401884706",
+      "league": "Football",
+      "name": "SC Freiburg at Mainz",
+      "date": "2026-12-13T14:30Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Mainz",
+          "short": "Mainz",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
+          "score": "0"
+        },
+        {
+          "name": "SC Freiburg",
+          "short": "Freiburg",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
+          "score": "0"
+        }
+      ],
+      "venue": "MEWA ARENA"
+    },
+    {
+      "id": "401884707",
+      "league": "Football",
+      "name": "Bayern Munich at TSG Hoffenheim",
+      "date": "2026-12-13T16:30Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "TSG Hoffenheim",
+          "short": "Hoffenheim",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+          "score": "0"
+        },
+        {
+          "name": "Bayern Munich",
+          "short": "Bayern",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+          "score": "0"
+        }
+      ],
+      "venue": "PreZero Arena"
+    },
+    {
+      "id": "401884702",
+      "league": "Football",
+      "name": "Bayer Leverkusen at Werder Bremen",
+      "date": "2026-12-13T18:30Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Werder Bremen",
+          "short": "Bremen",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
+          "score": "0"
+        },
+        {
+          "name": "Bayer Leverkusen",
+          "short": "Leverkusen",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Weserstadion"
+    },
+    {
+      "id": "401875007",
+      "league": "Football",
+      "name": "AS Roma at Lazio",
+      "date": "2026-12-13T11:30Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Lazio",
+          "short": "Lazio",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
+          "score": "0"
+        },
+        {
+          "name": "AS Roma",
+          "short": "AS Roma",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Olimpico"
+    },
+    {
+      "id": "401874766",
+      "league": "Football",
+      "name": "Torino at Internazionale",
+      "date": "2026-12-13T14:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Internazionale",
+          "short": "Inter Milan",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+          "score": "0"
+        },
+        {
+          "name": "Torino",
+          "short": "Torino",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
+          "score": "0"
+        }
+      ],
+      "venue": "San Siro"
+    },
+    {
+      "id": "401874761",
+      "league": "Football",
+      "name": "Fiorentina at Parma",
+      "date": "2026-12-13T17:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Parma",
+          "short": "Parma",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
+          "score": "0"
+        },
+        {
+          "name": "Fiorentina",
+          "short": "Fiorentina",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Ennio Tardini"
+    },
+    {
+      "id": "401875028",
+      "league": "Football",
+      "name": "AC Milan at Napoli",
+      "date": "2026-12-13T19:45Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Napoli",
+          "short": "Napoli",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+          "score": "0"
+        },
+        {
+          "name": "AC Milan",
+          "short": "Milan",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Stadio Diego Armando Maradona"
+    },
+    {
+      "id": "401938872",
+      "league": "Football",
+      "name": "Cruz Azul at Guadalajara",
+      "date": "2026-12-14T02:07Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Guadalajara",
+          "short": "Guadalajara",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/219.png",
+          "score": "0"
+        },
+        {
+          "name": "Cruz Azul",
+          "short": "Cruz Azul",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/218.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Estadio Akron"
+    },
+    {
+      "id": "401930977",
+      "league": "Football",
+      "name": "Jamaica at United States",
+      "date": "2026-12-13T20:30Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "United States",
+          "short": "USA",
+          "logo": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+          "score": "0"
+        },
+        {
+          "name": "Jamaica",
+          "short": "Jamaica",
+          "logo": "https://a.espncdn.com/i/teamlogos/countries/500/jam.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Chase Stadium"
+    },
+    {
+      "id": "401902847",
+      "league": "Football",
+      "name": "Manchester City at Crystal Palace",
+      "date": "2026-12-13T12:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Crystal Palace",
+          "short": "C Palace",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21037.png",
+          "score": "0"
+        },
+        {
+          "name": "Manchester City",
+          "short": "Man City",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19257.png",
+          "score": "0"
+        }
+      ],
+      "venue": "VBS Community Stadium"
+    },
+    {
+      "id": "401902850",
+      "league": "Football",
+      "name": "Brighton & Hove Albion at Manchester United",
+      "date": "2026-12-13T12:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Manchester United",
+          "short": "Man Utd",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20061.png",
+          "score": "0"
+        },
+        {
+          "name": "Brighton & Hove Albion",
+          "short": "Brighton",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19976.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Leigh Sports Village"
+    },
+    {
+      "id": "401902849",
+      "league": "Football",
+      "name": "Liverpool at Birmingham City",
+      "date": "2026-12-13T14:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Birmingham City",
+          "short": "Birmingham",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19968.png",
+          "score": "0"
+        },
         {
           "name": "Liverpool",
-          "short": "Liverpool",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+          "short": "Liverpool ",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19971.png",
+          "score": "0"
+        }
+      ],
+      "venue": "St. Andrew's Stadium"
+    },
+    {
+      "id": "401902845",
+      "league": "Football",
+      "name": "Aston Villa at West Ham United",
+      "date": "2026-12-13T14:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "West Ham United",
+          "short": "West Ham ",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19975.png",
+          "score": "0"
+        },
+        {
+          "name": "Aston Villa",
+          "short": "Aston Villa",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20707.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Victoria Road"
+    },
+    {
+      "id": "401876372",
+      "league": "Football",
+      "name": "Lille at Lorient",
+      "date": "2026-12-13T14:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Lorient",
+          "short": "Lorient",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
+          "score": "0"
+        },
+        {
+          "name": "Lille",
+          "short": "Lille",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Stade du Moustoir - Yves Allainmat"
+    },
+    {
+      "id": "401876369",
+      "league": "Football",
+      "name": "AS Monaco at Stade Rennais",
+      "date": "2026-12-13T16:15Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Stade Rennais",
+          "short": "Rennes",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
+          "score": "0"
+        },
+        {
+          "name": "AS Monaco",
+          "short": "Monaco",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Roazhon Park"
+    },
+    {
+      "id": "401876368",
+      "league": "Football",
+      "name": "Marseille at Lyon",
+      "date": "2026-12-13T19:45Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Lyon",
+          "short": "Lyon",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
+          "score": "0"
+        },
+        {
+          "name": "Marseille",
+          "short": "Marseille",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Groupama Stadium"
+    },
+    {
+      "id": "401875514",
+      "league": "Football",
+      "name": "Telstar at PSV Eindhoven",
+      "date": "2026-12-13T11:15Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "PSV Eindhoven",
+          "short": "PSV",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
+          "score": "0"
+        },
+        {
+          "name": "Telstar",
+          "short": "Telstar",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Philips Stadion"
+    },
+    {
+      "id": "401875518",
+      "league": "Football",
+      "name": "Feyenoord Rotterdam at FC Groningen",
+      "date": "2026-12-13T13:30Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "FC Groningen",
+          "short": "FC Groningen",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
+          "score": "0"
+        },
+        {
+          "name": "Feyenoord Rotterdam",
+          "short": "Feyenoord",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Euroborg"
+    },
+    {
+      "id": "401875512",
+      "league": "Football",
+      "name": "ADO Den Haag at Willem II",
+      "date": "2026-12-13T13:30Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Willem II",
+          "short": "Willem II",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
+          "score": "0"
+        },
+        {
+          "name": "ADO Den Haag",
+          "short": "ADO Den Haag",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Koning Willem II Stadion"
+    },
+    {
+      "id": "401875519",
+      "league": "Football",
+      "name": "NEC Nijmegen at AZ Alkmaar",
+      "date": "2026-12-13T15:45Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "AZ Alkmaar",
+          "short": "AZ Alkmaar",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
+          "score": "0"
+        },
+        {
+          "name": "NEC Nijmegen",
+          "short": "NEC",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
+          "score": "0"
+        }
+      ],
+      "venue": "AFAS Stadion"
+    },
+    {
+      "id": "401875520",
+      "league": "Football",
+      "name": "SC Cambuur at Ajax Amsterdam",
+      "date": "2026-12-13T19:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Ajax Amsterdam",
+          "short": "Ajax",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
+          "score": "0"
+        },
+        {
+          "name": "SC Cambuur",
+          "short": "Cambuur",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Johan Cruijff Arena"
+    },
+    {
+      "id": "401880096",
+      "league": "Football",
+      "name": "Norwich City at Lincoln City",
+      "date": "2026-12-13T14:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Lincoln City",
+          "short": "Lincoln City",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/314.png",
+          "score": "0"
+        },
+        {
+          "name": "Norwich City",
+          "short": "Norwich City",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/381.png",
+          "score": "0"
+        }
+      ],
+      "venue": "LNER Stadium"
+    },
+    {
+      "id": "401934695",
+      "league": "Football",
+      "name": "Bristol City at Norwich City",
+      "date": "2026-12-13T12:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Norwich City",
+          "short": "Norwich",
+          "logo": "",
+          "score": "0"
+        },
+        {
+          "name": "Bristol City",
+          "short": "Bristol City",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19974.png",
+          "score": "0"
+        }
+      ],
+      "venue": "The Nest"
+    },
+    {
+      "id": "401934668",
+      "league": "Football",
+      "name": "Halifax FC at Chester-le-Street Town",
+      "date": "2026-12-13T13:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Chester-le-Street Town",
+          "short": "Chester",
+          "logo": "",
+          "score": "0"
+        },
+        {
+          "name": "Halifax FC",
+          "short": "Halifax",
+          "logo": "",
+          "score": "0"
+        }
+      ],
+      "venue": "Moor Park"
+    },
+    {
+      "id": "401934669",
+      "league": "Football",
+      "name": "Leeds United at Derby County",
+      "date": "2026-12-13T13:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Derby County",
+          "short": "Derby",
+          "logo": "",
           "score": "0"
         },
         {
           "name": "Leeds United",
           "short": "Leeds",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21214.png",
           "score": "0"
         }
       ],
-      "venue": "Anfield"
+      "venue": "Don Amot Arena"
     },
     {
-      "id": "401878742",
+      "id": "401934670",
       "league": "Football",
-      "name": "Chelsea at Manchester City",
-      "date": "2026-12-12T17:30Z",
+      "name": "Stoke City at Durham",
+      "date": "2026-12-13T13:00Z",
       "state": "pre",
       "status": "Scheduled",
       "teams": [
         {
-          "name": "Manchester City",
-          "short": "Man City",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-          "score": "0"
-        },
-        {
-          "name": "Chelsea",
-          "short": "Chelsea",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-          "score": "0"
-        }
-      ],
-      "venue": "Etihad Stadium"
-    },
-    {
-      "id": "401882771",
-      "league": "Football",
-      "name": "Alavés at Levante",
-      "date": "2026-12-12T13:00Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Levante",
-          "short": "Levante",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
-          "score": "3"
-        },
-        {
-          "name": "Alavés",
-          "short": "Alavés",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-          "score": "3"
-        }
-      ],
-      "venue": "Estadi Ciutat de València"
-    },
-    {
-      "id": "401882767",
-      "league": "Football",
-      "name": "Rayo Vallecano at Villarreal",
-      "date": "2026-12-12T15:15Z",
-      "state": "in",
-      "status": "90'+5'",
-      "teams": [
-        {
-          "name": "Villarreal",
-          "short": "Villarreal",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-          "score": "2"
-        },
-        {
-          "name": "Rayo Vallecano",
-          "short": "Rayo",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-          "score": "0"
-        }
-      ],
-      "venue": "Estadio de la Cerámica"
-    },
-    {
-      "id": "401882770",
-      "league": "Football",
-      "name": "Barcelona at Málaga",
-      "date": "2026-12-12T17:30Z",
-      "state": "pre",
-      "status": "Scheduled",
-      "teams": [
-        {
-          "name": "Málaga",
-          "short": "Málaga",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
-          "score": "0"
-        },
-        {
-          "name": "Barcelona",
-          "short": "Barcelona",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-          "score": "0"
-        }
-      ],
-      "venue": "La Rosaleda"
-    },
-    {
-      "id": "401882775",
-      "league": "Football",
-      "name": "Racing Santander at Real Betis",
-      "date": "2026-12-12T20:00Z",
-      "state": "pre",
-      "status": "Scheduled",
-      "teams": [
-        {
-          "name": "Real Betis",
-          "short": "Betis",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-          "score": "0"
-        },
-        {
-          "name": "Racing Santander",
-          "short": "Racing",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
-          "score": "0"
-        }
-      ],
-      "venue": "Estadio La Cartuja"
-    },
-    {
-      "id": "401938766",
-      "league": "Football",
-      "name": "Charlotte FC at New England Revolution",
-      "date": "2026-12-12T23:30Z",
-      "state": "pre",
-      "status": "Scheduled",
-      "teams": [
-        {
-          "name": "New England Revolution",
-          "short": "New England",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/189.png",
-          "score": "0"
-        },
-        {
-          "name": "Charlotte FC",
-          "short": "Charlotte",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21300.png",
-          "score": "0"
-        }
-      ],
-      "venue": "Gillette Stadium"
-    },
-    {
-      "id": "401938810",
-      "league": "Football",
-      "name": "St. Louis CITY SC at Vancouver Whitecaps",
-      "date": "2026-12-13T02:00Z",
-      "state": "pre",
-      "status": "Scheduled",
-      "teams": [
-        {
-          "name": "Vancouver Whitecaps",
-          "short": "Vancouver",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9727.png",
-          "score": "0"
-        },
-        {
-          "name": "St. Louis CITY SC",
-          "short": "St. Louis",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21812.png",
-          "score": "0"
-        }
-      ],
-      "venue": "BC Place"
-    },
-    {
-      "id": "401884709",
-      "league": "Football",
-      "name": "FC Augsburg at Borussia Dortmund",
-      "date": "2026-12-12T14:30Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Borussia Dortmund",
-          "short": "Dortmund",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
-          "score": "4"
-        },
-        {
-          "name": "FC Augsburg",
-          "short": "Augsburg",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
-          "score": "2"
-        }
-      ],
-      "venue": "Signal Iduna Park"
-    },
-    {
-      "id": "401884703",
-      "league": "Football",
-      "name": "RB Leipzig at FC Cologne",
-      "date": "2026-12-12T14:30Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "FC Cologne",
-          "short": "Cologne",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
-          "score": "4"
-        },
-        {
-          "name": "RB Leipzig",
-          "short": "RB Leipzig",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
-          "score": "1"
-        }
-      ],
-      "venue": "RheinEnergieStadion"
-    },
-    {
-      "id": "401884701",
-      "league": "Football",
-      "name": "SV Elversberg at SC Paderborn 07",
-      "date": "2026-12-12T14:30Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "SC Paderborn 07",
-          "short": "Paderborn",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
-          "score": "1"
-        },
-        {
-          "name": "SV Elversberg",
-          "short": "Elversberg",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
-          "score": "4"
-        }
-      ],
-      "venue": "Home Deluxe Arena"
-    },
-    {
-      "id": "401884708",
-      "league": "Football",
-      "name": "1. FC Union Berlin at VfB Stuttgart",
-      "date": "2026-12-12T14:30Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "VfB Stuttgart",
-          "short": "Stuttgart",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
-          "score": "2"
-        },
-        {
-          "name": "1. FC Union Berlin",
-          "short": "Union Berlin",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
-          "score": "1"
-        }
-      ],
-      "venue": "MHPArena"
-    },
-    {
-      "id": "401884705",
-      "league": "Football",
-      "name": "Eintracht Frankfurt at Borussia Mönchengladbach",
-      "date": "2026-12-12T17:30Z",
-      "state": "pre",
-      "status": "Scheduled",
-      "teams": [
-        {
-          "name": "Borussia Mönchengladbach",
-          "short": "Gladbach",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
-          "score": "0"
-        },
-        {
-          "name": "Eintracht Frankfurt",
-          "short": "Frankfurt",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
-          "score": "0"
-        }
-      ],
-      "venue": "BORUSSIA-PARK"
-    },
-    {
-      "id": "401874820",
-      "league": "Football",
-      "name": "Venezia at Cagliari",
-      "date": "2026-12-12T14:00Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Cagliari",
-          "short": "Cagliari",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
-          "score": "0"
-        },
-        {
-          "name": "Venezia",
-          "short": "Venezia",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
-          "score": "0"
-        }
-      ],
-      "venue": "Unipol Domus"
-    },
-    {
-      "id": "401874982",
-      "league": "Football",
-      "name": "Sassuolo at Lecce",
-      "date": "2026-12-12T17:00Z",
-      "state": "in",
-      "status": "7'",
-      "teams": [
-        {
-          "name": "Lecce",
-          "short": "Lecce",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
-          "score": "0"
-        },
-        {
-          "name": "Sassuolo",
-          "short": "Sassuolo",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
-          "score": "0"
-        }
-      ],
-      "venue": "Via Del Mare"
-    },
-    {
-      "id": "401874821",
-      "league": "Football",
-      "name": "Bologna at Como",
-      "date": "2026-12-12T19:45Z",
-      "state": "pre",
-      "status": "Scheduled",
-      "teams": [
-        {
-          "name": "Como",
-          "short": "Como",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
-          "score": "0"
-        },
-        {
-          "name": "Bologna",
-          "short": "Bologna",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
-          "score": "0"
-        }
-      ],
-      "venue": "Giuseppe Sinigaglia"
-    },
-    {
-      "id": "401931776",
-      "league": "Football",
-      "name": "Naegohyang at AS FAR",
-      "date": "2026-12-12T19:00Z",
-      "state": "pre",
-      "status": "Scheduled",
-      "teams": [
-        {
-          "name": "AS FAR",
-          "short": "AS FAR",
+          "name": "Durham",
+          "short": "Durham",
           "logo": "",
           "score": "0"
         },
         {
-          "name": "Naegohyang",
-          "short": "Naegohyang",
+          "name": "Stoke City",
+          "short": "Stoke",
           "logo": "",
           "score": "0"
         }
       ],
-      "venue": "Stade Olympique de Rabat"
+      "venue": "Maiden Castle Sports Park"
     },
     {
-      "id": "401902848",
+      "id": "401934698",
       "league": "Football",
-      "name": "London City Lionesses at Chelsea",
-      "date": "2026-12-12T12:45Z",
-      "state": "post",
-      "status": "FT",
+      "name": "Milton Keynes Dons at Portsmouth",
+      "date": "2026-12-13T13:00Z",
+      "state": "pre",
+      "status": "Scheduled",
       "teams": [
         {
-          "name": "Chelsea",
-          "short": "Chelsea ",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19970.png",
-          "score": "5"
+          "name": "Portsmouth",
+          "short": "Portsmouth",
+          "logo": "",
+          "score": "0"
         },
         {
-          "name": "London City Lionesses",
-          "short": "London City",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21053.png",
-          "score": "1"
+          "name": "Milton Keynes Dons",
+          "short": "MK Dons",
+          "logo": "",
+          "score": "0"
         }
       ],
-      "venue": "Stamford Bridge"
+      "venue": "Fratton Park"
     },
     {
-      "id": "401876370",
+      "id": "401934672",
       "league": "Football",
-      "name": "Paris FC at Paris Saint-Germain",
-      "date": "2026-12-12T16:15Z",
+      "name": "Burnley at Sheffield United",
+      "date": "2026-12-13T13:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Sheffield United",
+          "short": "Sheffield Utd",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21038.png",
+          "score": "0"
+        },
+        {
+          "name": "Burnley",
+          "short": "Burnley",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21048.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Attis Arena"
+    },
+    {
+      "id": "401934697",
+      "league": "Football",
+      "name": "Southampton at Ipswich Town",
+      "date": "2026-12-13T13:30Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Ipswich Town",
+          "short": "Ipswich",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21068.png",
+          "score": "0"
+        },
+        {
+          "name": "Southampton",
+          "short": "Southampton",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21039.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Portman Road"
+    },
+    {
+      "id": "401934700",
+      "league": "Football",
+      "name": "Lewes at AFC Wimbledon",
+      "date": "2026-12-13T14:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "AFC Wimbledon",
+          "short": "Wimbledon",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21218.png",
+          "score": "0"
+        },
+        {
+          "name": "Lewes",
+          "short": "Lewes",
+          "logo": "",
+          "score": "0"
+        }
+      ],
+      "venue": "The Cherry Red Records Stadium"
+    },
+    {
+      "id": "401934682",
+      "league": "Football",
+      "name": "Leicester City at Brentford",
+      "date": "2026-12-13T14:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Brentford",
+          "short": "Brentford",
+          "logo": "",
+          "score": "0"
+        },
+        {
+          "name": "Leicester City",
+          "short": "Leicester",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21036.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Honeycroft"
+    },
+    {
+      "id": "401934674",
+      "league": "Football",
+      "name": "Moneyfields at Dulwich Hamlet",
+      "date": "2026-12-13T14:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Dulwich Hamlet",
+          "short": "Dulwich",
+          "logo": "",
+          "score": "0"
+        },
+        {
+          "name": "Moneyfields",
+          "short": "Moneyfields",
+          "logo": "",
+          "score": "0"
+        }
+      ],
+      "venue": "Champion Hill"
+    },
+    {
+      "id": "401934699",
+      "league": "Football",
+      "name": "Watford at Fulham",
+      "date": "2026-12-13T14:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Fulham",
+          "short": "Fulham",
+          "logo": "",
+          "score": "0"
+        },
+        {
+          "name": "Watford",
+          "short": "Watford",
+          "logo": "",
+          "score": "0"
+        }
+      ],
+      "venue": "Craven Cottage"
+    },
+    {
+      "id": "401934666",
+      "league": "Football",
+      "name": "Newcastle United at Mancunian Unity",
+      "date": "2026-12-13T14:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Mancunian Unity",
+          "short": "Mancunian",
+          "logo": "",
+          "score": "0"
+        },
+        {
+          "name": "Newcastle United",
+          "short": "Newcastle",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21076.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Emplas Commercial North Stadium"
+    },
+    {
+      "id": "401934680",
+      "league": "Football",
+      "name": "Crewe Alexandra at Middlesbrough",
+      "date": "2026-12-13T14:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Middlesbrough",
+          "short": "Middlesbrough",
+          "logo": "",
+          "score": "0"
+        },
+        {
+          "name": "Crewe Alexandra",
+          "short": "Crewe",
+          "logo": "",
+          "score": "0"
+        }
+      ],
+      "venue": "The MAP Group UK Stadium"
+    },
+    {
+      "id": "401934696",
+      "league": "Football",
+      "name": "Keynsham Town at Oxford United",
+      "date": "2026-12-13T14:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Oxford United",
+          "short": "Oxford Utd",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21043.png",
+          "score": "0"
+        },
+        {
+          "name": "Keynsham Town",
+          "short": "Keynsham",
+          "logo": "",
+          "score": "0"
+        }
+      ],
+      "venue": "RAW Charging Stadium"
+    },
+    {
+      "id": "401934667",
+      "league": "Football",
+      "name": "Loughborough at Stockport County",
+      "date": "2026-12-13T14:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Stockport County",
+          "short": "Stockport",
+          "logo": "",
+          "score": "0"
+        },
+        {
+          "name": "Loughborough",
+          "short": "Loughborough",
+          "logo": "",
+          "score": "0"
+        }
+      ],
+      "venue": "The Ground Up Solutions Stadium"
+    },
+    {
+      "id": "401934673",
+      "league": "Football",
+      "name": "Cambridge United WFC at Wolverhampton",
+      "date": "2026-12-13T14:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Wolverhampton",
+          "short": "Wolves",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21042.png",
+          "score": "0"
+        },
+        {
+          "name": "Cambridge United WFC",
+          "short": "Cambridge Utd",
+          "logo": "",
+          "score": "0"
+        }
+      ],
+      "venue": "New Bucks Head"
+    },
+    {
+      "id": "401934681",
+      "league": "Football",
+      "name": "Rugby Borough at Leafield Athletic",
+      "date": "2026-12-13T15:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Leafield Athletic",
+          "short": "Leafield",
+          "logo": "",
+          "score": "0"
+        },
+        {
+          "name": "Rugby Borough",
+          "short": "Rugby",
+          "logo": "",
+          "score": "0"
+        }
+      ],
+      "venue": "Castle Vale Stadium"
+    },
+    {
+      "id": "401882432",
+      "league": "Football",
+      "name": "Athletic Club at Granada",
+      "date": "2026-12-13T11:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Granada",
+          "short": "Granada",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21140.png",
+          "score": "0"
+        },
+        {
+          "name": "Athletic Club",
+          "short": "Athletic ",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21372.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Ciudad Deportiva del Granada CF"
+    },
+    {
+      "id": "401882430",
+      "league": "Football",
+      "name": "Atlético Madrid at Real Sociedad",
+      "date": "2026-12-13T11:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Real Sociedad",
+          "short": "Real Sociedad",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21428.png",
+          "score": "0"
+        },
+        {
+          "name": "Atlético Madrid",
+          "short": "Atlético Madrid",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20093.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Instalaciones de Zubieta"
+    },
+    {
+      "id": "401882433",
+      "league": "Football",
+      "name": "Sevilla at Espanyol",
+      "date": "2026-12-13T15:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Espanyol",
+          "short": "Espanyol",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21154.png",
+          "score": "0"
+        },
+        {
+          "name": "Sevilla",
+          "short": "Sevilla",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21424.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Ciutat Esportiva Dani Jarque"
+    },
+    {
+      "id": "401882435",
+      "league": "Football",
+      "name": "Eibar at Tenerife",
+      "date": "2026-12-13T16:30Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Tenerife",
+          "short": "Tenerife",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131393.png",
+          "score": "0"
+        },
+        {
+          "name": "Eibar",
+          "short": "Eibar",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21376.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Estadio Heliodoro Rodríguez López"
+    },
+    {
+      "id": "401882434",
+      "league": "Football",
+      "name": "Deportivo at Dux Logroño",
+      "date": "2026-12-13T17:30Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Dux Logroño",
+          "short": " Dux Logroño",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21175.png",
+          "score": "0"
+        },
+        {
+          "name": "Deportivo",
+          "short": "Deportivo",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21145.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Las Gaunas"
+    },
+    {
+      "id": "401878311",
+      "league": "Football",
+      "name": "Motherwell at Heart of Midlothian",
+      "date": "2026-12-13T15:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Heart of Midlothian",
+          "short": "Hearts",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
+          "score": "0"
+        },
+        {
+          "name": "Motherwell",
+          "short": "Motherwell",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/266.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Tynecastle Park"
+    },
+    {
+      "id": "401920022",
+      "league": "Football",
+      "name": "Rangers at Hibernian",
+      "date": "2026-12-13T15:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Hibernian",
+          "short": "Hibernian",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/258.png",
+          "score": "0"
+        },
+        {
+          "name": "Rangers",
+          "short": "Rangers",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/257.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Hampden Park"
+    },
+    {
+      "id": "401892123",
+      "league": "Football",
+      "name": "Wellington Phoenix at Western Sydney Wanderers FC",
+      "date": "2026-12-13T08:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Western Sydney Wanderers FC",
+          "short": "Western Sydney",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13696.png",
+          "score": "0"
+        },
+        {
+          "name": "Wellington Phoenix",
+          "short": "Wellington",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8352.png",
+          "score": "0"
+        }
+      ],
+      "venue": "CommBank Stadium"
+    },
+    {
+      "id": "401913221",
+      "league": "Football",
+      "name": "Brisbane Roar at Central Coast Mariners",
+      "date": "2026-12-13T06:00Z",
       "state": "in",
       "status": "HT",
       "teams": [
         {
-          "name": "Paris Saint-Germain",
-          "short": "PSG",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
-          "score": "2"
-        },
-        {
-          "name": "Paris FC",
-          "short": "Paris FC",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png",
-          "score": "0"
-        }
-      ],
-      "venue": "Parc des Princes"
-    },
-    {
-      "id": "401876376",
-      "league": "Football",
-      "name": "Strasbourg at Angers",
-      "date": "2026-12-12T19:45Z",
-      "state": "pre",
-      "status": "Scheduled",
-      "teams": [
-        {
-          "name": "Angers",
-          "short": "Angers",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
-          "score": "0"
-        },
-        {
-          "name": "Strasbourg",
-          "short": "Strasbourg",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
-          "score": "0"
-        }
-      ],
-      "venue": "Stade Raymond Kopa"
-    },
-    {
-      "id": "401876374",
-      "league": "Football",
-      "name": "Troyes at Brest",
-      "date": "2026-12-12T19:45Z",
-      "state": "pre",
-      "status": "Scheduled",
-      "teams": [
-        {
-          "name": "Brest",
-          "short": "Brest",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
-          "score": "0"
-        },
-        {
-          "name": "Troyes",
-          "short": "Troyes",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
-          "score": "0"
-        }
-      ],
-      "venue": "Stade Francis-Le Blé"
-    },
-    {
-      "id": "401876373",
-      "league": "Football",
-      "name": "Le Mans at Le Havre AC",
-      "date": "2026-12-12T19:45Z",
-      "state": "pre",
-      "status": "Scheduled",
-      "teams": [
-        {
-          "name": "Le Havre AC",
-          "short": "Le Havre AC",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
-          "score": "0"
-        },
-        {
-          "name": "Le Mans",
-          "short": "Le Mans",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
-          "score": "0"
-        }
-      ],
-      "venue": "Stade Océane"
-    },
-    {
-      "id": "401876371",
-      "league": "Football",
-      "name": "Lens at Nice",
-      "date": "2026-12-12T19:45Z",
-      "state": "pre",
-      "status": "Scheduled",
-      "teams": [
-        {
-          "name": "Nice",
-          "short": "Nice",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
-          "score": "0"
-        },
-        {
-          "name": "Lens",
-          "short": "Lens",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
-          "score": "0"
-        }
-      ],
-      "venue": "Allianz Riviera"
-    },
-    {
-      "id": "401875516",
-      "league": "Football",
-      "name": "Fortuna Sittard at FC Utrecht",
-      "date": "2026-12-12T15:30Z",
-      "state": "in",
-      "status": "75'",
-      "teams": [
-        {
-          "name": "FC Utrecht",
-          "short": "FC Utrecht",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
+          "name": "Central Coast Mariners",
+          "short": "CC Mariners",
+          "logo": "",
           "score": "1"
         },
         {
-          "name": "Fortuna Sittard",
-          "short": "Fortuna",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
+          "name": "Brisbane Roar",
+          "short": "Brisbane",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20281.png",
+          "score": "2"
+        }
+      ],
+      "venue": "Central Coast Stadium"
+    },
+    {
+      "id": "401885374",
+      "league": "Football",
+      "name": "C.D. Nacional at Casa Pia",
+      "date": "2026-12-13T15:30Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Casa Pia",
+          "short": "Casa Pia",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21581.png",
+          "score": "0"
+        },
+        {
+          "name": "C.D. Nacional",
+          "short": "Nacional",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3472.png",
           "score": "0"
         }
       ],
-      "venue": "Stadion Galgenwaard"
+      "venue": "Estádio Municipal de Rio Maior"
     },
     {
-      "id": "401875513",
+      "id": "401885370",
       "league": "Football",
-      "name": "Go Ahead Eagles at Heerenveen",
-      "date": "2026-12-12T17:45Z",
+      "name": "FC Famalicao at Moreirense",
+      "date": "2026-12-13T15:30Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Moreirense",
+          "short": "Moreirense",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3696.png",
+          "score": "0"
+        },
+        {
+          "name": "FC Famalicao",
+          "short": "FC Famalicao",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12698.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Estádio Comendador Joaquim de Almeida Freitas"
+    },
+    {
+      "id": "401885367",
+      "league": "Football",
+      "name": "Alverca at Vitória de Guimaraes",
+      "date": "2026-12-13T18:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Vitória de Guimaraes",
+          "short": "Vitória ",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5309.png",
+          "score": "0"
+        },
+        {
+          "name": "Alverca",
+          "short": "Alverca",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21613.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Estádio D. Afonso Henriques"
+    },
+    {
+      "id": "401885369",
+      "league": "Football",
+      "name": "Estrela at FC Porto",
+      "date": "2026-12-13T20:30Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "FC Porto",
+          "short": "FC Porto",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
+          "score": "0"
+        },
+        {
+          "name": "Estrela",
+          "short": "Estrela",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21610.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Estádio do Dragão"
+    },
+    {
+      "id": "401888222",
+      "league": "Football",
+      "name": "Genclerbirligi at Kocaelispor",
+      "date": "2026-12-13T10:30Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Kocaelispor",
+          "short": "Kocaelispor",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/995.png",
+          "score": "0"
+        },
+        {
+          "name": "Genclerbirligi",
+          "short": "Genclerbirli",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/996.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Yildiz Entegre Kocaeli Stadyumu"
+    },
+    {
+      "id": "401888225",
+      "league": "Football",
+      "name": "Istanbul Basaksehir at Caykur Rizespor",
+      "date": "2026-12-13T13:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Caykur Rizespor",
+          "short": "Caykur Rizespor",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7656.png",
+          "score": "0"
+        },
+        {
+          "name": "Istanbul Basaksehir",
+          "short": "Istanbul BB",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7914.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Estadio Caykur Didi"
+    },
+    {
+      "id": "401888224",
+      "league": "Football",
+      "name": "Konyaspor at Goztepe",
+      "date": "2026-12-13T13:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Goztepe",
+          "short": "Goztepe",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png",
+          "score": "0"
+        },
+        {
+          "name": "Konyaspor",
+          "short": "Konyaspor",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7648.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Göztepe Gürsel Aksel Stadi"
+    },
+    {
+      "id": "401888223",
+      "league": "Football",
+      "name": "Trabzonspor at Fenerbahce",
+      "date": "2026-12-13T16:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Fenerbahce",
+          "short": "Fenerbahce",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
+          "score": "0"
+        },
+        {
+          "name": "Trabzonspor",
+          "short": "Trabzonspor",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Şükrü Saracoğlu Stadium"
+    },
+    {
+      "id": "401933124",
+      "league": "Football",
+      "name": "FC Haka at Tampere United",
+      "date": "2026-12-13T12:45Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Tampere United",
+          "short": "Tampere Unit",
+          "logo": "",
+          "score": "0"
+        },
+        {
+          "name": "FC Haka",
+          "short": "FC Haka",
+          "logo": "",
+          "score": "0"
+        }
+      ],
+      "venue": "Pirkkahalli C"
+    },
+    {
+      "id": "401878919",
+      "league": "Football",
+      "name": "Royal Charleroi SC at Anderlecht",
+      "date": "2026-12-13T12:30Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Anderlecht",
+          "short": "Anderlecht",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/441.png",
+          "score": "0"
+        },
+        {
+          "name": "Royal Charleroi SC",
+          "short": "Royal Charleroi",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3616.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Lotto Park"
+    },
+    {
+      "id": "401878918",
+      "league": "Football",
+      "name": "KVC Westerlo at Club Brugge",
+      "date": "2026-12-13T15:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Club Brugge",
+          "short": "Club Brugge",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
+          "score": "0"
+        },
+        {
+          "name": "KVC Westerlo",
+          "short": "Westerlo",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/606.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Jan Breydel Stadium"
+    },
+    {
+      "id": "401878916",
+      "league": "Football",
+      "name": "Union St.-Gilloise at KV Mechelen",
+      "date": "2026-12-13T17:30Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "KV Mechelen",
+          "short": "KV Mechelen",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7879.png",
+          "score": "0"
+        },
+        {
+          "name": "Union St.-Gilloise",
+          "short": "Union SG",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5807.png",
+          "score": "0"
+        }
+      ],
+      "venue": "AFAS Stadion"
+    },
+    {
+      "id": "401878917",
+      "league": "Football",
+      "name": "Sint-Truidense at KAA Gent",
+      "date": "2026-12-13T18:15Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "KAA Gent",
+          "short": "KAA Gent",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3611.png",
+          "score": "0"
+        },
+        {
+          "name": "Sint-Truidense",
+          "short": "Sint-Truidense",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/936.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Ghelamco Arena"
+    },
+    {
+      "id": "401883091",
+      "league": "Football",
+      "name": "Sporting Gijón at Eibar",
+      "date": "2026-12-13T13:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Eibar",
+          "short": "Eibar",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3752.png",
+          "score": "0"
+        },
+        {
+          "name": "Sporting Gijón",
+          "short": "Gijón",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3788.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Ipurua"
+    },
+    {
+      "id": "401883090",
+      "league": "Football",
+      "name": "Girona at Granada",
+      "date": "2026-12-13T15:15Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Granada",
+          "short": "Granada",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3747.png",
+          "score": "0"
+        },
+        {
+          "name": "Girona",
+          "short": "Girona",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9812.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Nuevo Estadio de Los Cármenes"
+    },
+    {
+      "id": "401883092",
+      "league": "Football",
+      "name": "Castellón at Córdoba",
+      "date": "2026-12-13T17:30Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Córdoba",
+          "short": "Córdoba",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8447.png",
+          "score": "0"
+        },
+        {
+          "name": "Castellón",
+          "short": "Castellón",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4438.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Estadio Municipal Nuevo El Arcángel"
+    },
+    {
+      "id": "401883088",
+      "league": "Football",
+      "name": "Burgos at Mallorca",
+      "date": "2026-12-13T17:30Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Mallorca",
+          "short": "Mallorca",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/84.png",
+          "score": "0"
+        },
+        {
+          "name": "Burgos",
+          "short": "Burgos",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12597.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Estadi Mallorca Son Moix"
+    },
+    {
+      "id": "401883087",
+      "league": "Football",
+      "name": "Tenerife at Real Valladolid",
+      "date": "2026-12-13T20:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Real Valladolid",
+          "short": "Valladolid",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/95.png",
+          "score": "0"
+        },
+        {
+          "name": "Tenerife",
+          "short": "Tenerife",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/245.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Estadio José Zorrilla"
+    },
+    {
+      "id": "401885022",
+      "league": "Football",
+      "name": "VfL Wolfsburg at SpVgg Greuther Fürth",
+      "date": "2026-12-13T12:30Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "SpVgg Greuther Fürth",
+          "short": "Greuther Furth",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3070.png",
+          "score": "0"
+        },
+        {
+          "name": "VfL Wolfsburg",
+          "short": "Wolfsburg",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/138.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Sportpark Ronhof - Thomas Sommer"
+    },
+    {
+      "id": "401885028",
+      "league": "Football",
+      "name": "1. FC Heidenheim 1846 at VfL Bochum",
+      "date": "2026-12-13T12:30Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "VfL Bochum",
+          "short": "Bochum",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/121.png",
+          "score": "0"
+        },
+        {
+          "name": "1. FC Heidenheim 1846",
+          "short": "Heidenheim",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6418.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Vonovia Ruhrstadion"
+    },
+    {
+      "id": "401885021",
+      "league": "Football",
+      "name": "St. Pauli at VfL Osnabruck",
+      "date": "2026-12-13T12:30Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "VfL Osnabruck",
+          "short": "Osnabruck",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7013.png",
+          "score": "0"
+        },
+        {
+          "name": "St. Pauli",
+          "short": "St. Pauli",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/270.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Stadion an der Bremer Brücke'"
+    },
+    {
+      "id": "401899497",
+      "league": "Football",
+      "name": "Carrarese at Cremonese",
+      "date": "2026-12-13T14:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Cremonese",
+          "short": "Cremonese",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4050.png",
+          "score": "0"
+        },
+        {
+          "name": "Carrarese",
+          "short": "Carrarese",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3988.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Stadio Giovanni Zini"
+    },
+    {
+      "id": "401899491",
+      "league": "Football",
+      "name": "Hellas Verona at Sudtirol",
+      "date": "2026-12-13T14:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Sudtirol",
+          "short": "Sudtirol",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11139.png",
+          "score": "0"
+        },
+        {
+          "name": "Hellas Verona",
+          "short": "Verona",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/119.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Stadio Druso"
+    },
+    {
+      "id": "401899490",
+      "league": "Football",
+      "name": "Arezzo at Virtus Entella",
+      "date": "2026-12-13T14:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Virtus Entella",
+          "short": "Virtus Entella",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11137.png",
+          "score": "0"
+        },
+        {
+          "name": "Arezzo",
+          "short": "Arezzo",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3345.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Comunale Aldo Gastaldi"
+    },
+    {
+      "id": "401899499",
+      "league": "Football",
+      "name": "Empoli at US Avellino",
+      "date": "2026-12-13T16:15Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "US Avellino",
+          "short": "Avellino",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4055.png",
+          "score": "0"
+        },
+        {
+          "name": "Empoli",
+          "short": "Empoli",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2574.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Partenio"
+    },
+    {
+      "id": "401899494",
+      "league": "Football",
+      "name": "Catanzaro at Modena",
+      "date": "2026-12-13T18:30Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Modena",
+          "short": "Modena",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2573.png",
+          "score": "0"
+        },
+        {
+          "name": "Catanzaro",
+          "short": "Catanzaro",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3257.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Alberto Braglia"
+    },
+    {
+      "id": "401881728",
+      "league": "Football",
+      "name": "SK Sturm Graz at Grazer AK",
+      "date": "2026-12-13T13:30Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Grazer AK",
+          "short": "Grazer",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21846.png",
+          "score": "0"
+        },
+        {
+          "name": "SK Sturm Graz",
+          "short": "Sturm Graz",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3746.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Merkur Arena"
+    },
+    {
+      "id": "401881731",
+      "league": "Football",
+      "name": "Wolfsberger at RB Salzburg",
+      "date": "2026-12-13T13:30Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "RB Salzburg",
+          "short": "RB Salzburg",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2790.png",
+          "score": "0"
+        },
+        {
+          "name": "Wolfsberger",
+          "short": "Wolfsberger",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13294.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Red Bull Arena Salzburg"
+    },
+    {
+      "id": "401881730",
+      "league": "Football",
+      "name": "Austria Vienna at LASK Linz",
+      "date": "2026-12-13T16:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "LASK Linz",
+          "short": "LASK Linz",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
+          "score": "0"
+        },
+        {
+          "name": "Austria Vienna",
+          "short": "Vienna",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1382.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Raiffeisen Arena (Linz)"
+    },
+    {
+      "id": "401896712",
+      "league": "Football",
+      "name": "Olympiacos at Atromitos",
+      "date": "2026-12-13T15:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Atromitos",
+          "short": "Atromitos",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6790.png",
+          "score": "0"
+        },
+        {
+          "name": "Olympiacos",
+          "short": "Olympiacos",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/435.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Peristeri Stadium"
+    },
+    {
+      "id": "401896713",
+      "league": "Football",
+      "name": "Volos NFC at AEK Athens",
+      "date": "2026-12-13T17:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "AEK Athens",
+          "short": "AEK Athens",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
+          "score": "0"
+        },
+        {
+          "name": "Volos NFC",
+          "short": "Volos",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20043.png",
+          "score": "0"
+        }
+      ],
+      "venue": "OPAP Arena"
+    },
+    {
+      "id": "401896709",
+      "league": "Football",
+      "name": "Panathinaikos at PAOK",
+      "date": "2026-12-13T17:30Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "PAOK",
+          "short": "PAOK",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/605.png",
+          "score": "0"
+        },
+        {
+          "name": "Panathinaikos",
+          "short": "Panathinaikos",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/443.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Toumba Stadium"
+    },
+    {
+      "id": "401937008",
+      "league": "Football",
+      "name": "France U17 at Senegal U17",
+      "date": "2026-12-13T12:30Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Senegal U17",
+          "short": "Senegal",
+          "logo": "https://a.espncdn.com/i/teamlogos/countries/500/sen.png",
+          "score": "0"
+        },
+        {
+          "name": "France U17",
+          "short": "France ",
+          "logo": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Aspire Zone Pitch 2"
+    },
+    {
+      "id": "401937033",
+      "league": "Football",
+      "name": "Italy U17 at Spain U17",
+      "date": "2026-12-13T16:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Spain U17",
+          "short": "Spain ",
+          "logo": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png",
+          "score": "0"
+        },
+        {
+          "name": "Italy U17",
+          "short": "Italy",
+          "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Ahmad bin Ali Stadium"
+    },
+    {
+      "id": "401930896",
+      "league": "Football",
+      "name": "PEC Zwolle at FC Twente",
+      "date": "2026-12-13T11:15Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "FC Twente",
+          "short": "FC Twente",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20114.png",
+          "score": "0"
+        },
+        {
+          "name": "PEC Zwolle",
+          "short": "PEC Zwolle",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20797.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Sportpark Schreurserve-Enschede"
+    },
+    {
+      "id": "401930897",
+      "league": "Football",
+      "name": "AZ Alkmaar at Heerenveen",
+      "date": "2026-12-13T11:15Z",
       "state": "pre",
       "status": "Scheduled",
       "teams": [
         {
           "name": "Heerenveen",
           "short": "Heerenveen",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20800.png",
           "score": "0"
         },
         {
-          "name": "Go Ahead Eagles",
-          "short": "Go Ahead Eagles",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
+          "name": "AZ Alkmaar",
+          "short": "AZ Alkmaar",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21977.png",
           "score": "0"
         }
       ],
-      "venue": "Abe Lenstra Stadion"
+      "venue": "Sportpark Skoatterwald"
     },
     {
-      "id": "401875515",
+      "id": "401930881",
       "league": "Football",
-      "name": "Excelsior at PEC Zwolle",
-      "date": "2026-12-12T20:00Z",
+      "name": "Ajax Amsterdam at Jong Ajax",
+      "date": "2026-12-13T11:15Z",
       "state": "pre",
       "status": "Scheduled",
       "teams": [
         {
-          "name": "PEC Zwolle",
-          "short": "PEC Zwolle",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
-          "score": "0"
-        },
-        {
-          "name": "Excelsior",
-          "short": "Excelsior",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
-          "score": "0"
-        }
-      ],
-      "venue": "MAC³PARK Stadion"
-    },
-    {
-      "id": "401880094",
-      "league": "Football",
-      "name": "Middlesbrough at Preston North End",
-      "date": "2026-12-12T12:30Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Preston North End",
-          "short": "Preston",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/394.png",
-          "score": "1"
-        },
-        {
-          "name": "Middlesbrough",
-          "short": "Boro",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/369.png",
-          "score": "3"
-        }
-      ],
-      "venue": "Deepdale"
-    },
-    {
-      "id": "401880093",
-      "league": "Football",
-      "name": "Watford at Queens Park Rangers",
-      "date": "2026-12-12T12:30Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Queens Park Rangers",
-          "short": "QPR",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/334.png",
-          "score": "3"
-        },
-        {
-          "name": "Watford",
-          "short": "Watford",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/395.png",
-          "score": "2"
-        }
-      ],
-      "venue": "MATRADE Loftus Road"
-    },
-    {
-      "id": "401880091",
-      "league": "Football",
-      "name": "West Bromwich Albion at Stoke City",
-      "date": "2026-12-12T12:30Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Stoke City",
-          "short": "Stoke",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/336.png",
-          "score": "1"
-        },
-        {
-          "name": "West Bromwich Albion",
-          "short": "West Brom",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/383.png",
-          "score": "0"
-        }
-      ],
-      "venue": "bet365 Stadium"
-    },
-    {
-      "id": "401880100",
-      "league": "Football",
-      "name": "Derby County at Blackburn Rovers",
-      "date": "2026-12-12T15:00Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Blackburn Rovers",
-          "short": "Blackburn",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/365.png",
-          "score": "0"
-        },
-        {
-          "name": "Derby County",
-          "short": "Derby",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/374.png",
-          "score": "1"
-        }
-      ],
-      "venue": "Ewood Park"
-    },
-    {
-      "id": "401880098",
-      "league": "Football",
-      "name": "Southampton at Cardiff City",
-      "date": "2026-12-12T15:00Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Cardiff City",
-          "short": "Cardiff",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/347.png",
-          "score": "4"
-        },
-        {
-          "name": "Southampton",
-          "short": "Southampton",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/376.png",
-          "score": "1"
-        }
-      ],
-      "venue": "Cardiff City Stadium"
-    },
-    {
-      "id": "401880097",
-      "league": "Football",
-      "name": "Swansea City at Charlton Athletic",
-      "date": "2026-12-12T15:00Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Charlton Athletic",
-          "short": "Charlton",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/372.png",
-          "score": "1"
-        },
-        {
-          "name": "Swansea City",
-          "short": "Swansea",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/318.png",
-          "score": "1"
-        }
-      ],
-      "venue": "The Valley"
-    },
-    {
-      "id": "401880095",
-      "league": "Football",
-      "name": "Birmingham City at Portsmouth",
-      "date": "2026-12-12T15:00Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Portsmouth",
-          "short": "Portsmouth",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/385.png",
-          "score": "0"
-        },
-        {
-          "name": "Birmingham City",
-          "short": "Birmingham",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/392.png",
-          "score": "1"
-        }
-      ],
-      "venue": "Fratton Park"
-    },
-    {
-      "id": "401880092",
-      "league": "Football",
-      "name": "Burnley at Sheffield United",
-      "date": "2026-12-12T15:00Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Sheffield United",
-          "short": "Sheffield Utd",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/398.png",
-          "score": "3"
-        },
-        {
-          "name": "Burnley",
-          "short": "Burnley",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/379.png",
-          "score": "0"
-        }
-      ],
-      "venue": "Bramall Lane"
-    },
-    {
-      "id": "401880090",
-      "league": "Football",
-      "name": "Bristol City at West Ham United",
-      "date": "2026-12-12T15:00Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "West Ham United",
-          "short": "West Ham",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
-          "score": "2"
-        },
-        {
-          "name": "Bristol City",
-          "short": "Bristol City",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/333.png",
-          "score": "0"
-        }
-      ],
-      "venue": "London Stadium"
-    },
-    {
-      "id": "401880089",
-      "league": "Football",
-      "name": "Millwall at Wolverhampton Wanderers",
-      "date": "2026-12-12T15:00Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Wolverhampton Wanderers",
-          "short": "Wolves",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/380.png",
-          "score": "1"
-        },
-        {
-          "name": "Millwall",
-          "short": "Millwall",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/391.png",
-          "score": "1"
-        }
-      ],
-      "venue": "Molineux Stadium"
-    },
-    {
-      "id": "401938605",
-      "league": "Football",
-      "name": "Sporting Jax at Lexington SC",
-      "date": "2026-12-12T17:00Z",
-      "state": "pre",
-      "status": "Scheduled",
-      "teams": [
-        {
-          "name": "Lexington SC",
-          "short": "Lexington",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131451.png",
-          "score": "0"
-        },
-        {
-          "name": "Sporting Jax",
-          "short": "Sporting Jax",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131453.png",
-          "score": "0"
-        }
-      ],
-      "venue": "Lexington Stadium"
-    },
-    {
-      "id": "401934671",
-      "league": "Football",
-      "name": "Sunderland at Nottingham Forest",
-      "date": "2026-12-12T12:15Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Nottingham Forest",
-          "short": "Nottm Forest",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21070.png",
-          "score": "3"
-        },
-        {
-          "name": "Sunderland",
-          "short": "Sunderland",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21060.png",
-          "score": "2"
-        }
-      ],
-      "venue": "The City Ground"
-    },
-    {
-      "id": "401882431",
-      "league": "Football",
-      "name": "FC Badalona at Madrid CFF",
-      "date": "2026-12-12T14:30Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Madrid CFF",
-          "short": "Madrid CFF",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21425.png",
-          "score": "1"
-        },
-        {
-          "name": "FC Badalona",
-          "short": "Badalona",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21149.png",
-          "score": "1"
-        }
-      ],
-      "venue": "Estadio Fernando Torres"
-    },
-    {
-      "id": "401882429",
-      "league": "Football",
-      "name": "Barcelona at Valencia",
-      "date": "2026-12-12T15:30Z",
-      "state": "in",
-      "status": "75'",
-      "teams": [
-        {
-          "name": "Valencia",
-          "short": "Valencia",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21374.png",
-          "score": "1"
-        },
-        {
-          "name": "Barcelona",
-          "short": "Barcelona",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20091.png",
-          "score": "1"
-        }
-      ],
-      "venue": "Estadio Antonio Puchades"
-    },
-    {
-      "id": "401882436",
-      "league": "Football",
-      "name": "Real Madrid at Alavés",
-      "date": "2026-12-12T19:30Z",
-      "state": "pre",
-      "status": "Scheduled",
-      "teams": [
-        {
-          "name": "Alavés",
-          "short": "Alavés",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21378.png",
-          "score": "0"
-        },
-        {
-          "name": "Real Madrid",
-          "short": "Real Madrid",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21128.png",
-          "score": "0"
-        }
-      ],
-      "venue": "Mendizorrotza"
-    },
-    {
-      "id": "401885640",
-      "league": "Football",
-      "name": "Le Havre AC at FC Fleury 91",
-      "date": "2026-12-12T17:00Z",
-      "state": "in",
-      "status": "5'",
-      "teams": [
-        {
-          "name": "FC Fleury 91",
-          "short": "Fleury",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21637.png",
-          "score": "0"
-        },
-        {
-          "name": "Le Havre AC",
-          "short": "Le Havre AC",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21635.png",
-          "score": "0"
-        }
-      ],
-      "venue": "Stade Robert Bobin"
-    },
-    {
-      "id": "401885598",
-      "league": "Football",
-      "name": "Strasbourg at Montpellier",
-      "date": "2026-12-12T17:00Z",
-      "state": "in",
-      "status": "7'",
-      "teams": [
-        {
-          "name": "Montpellier",
-          "short": "Montpellier",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21638.png",
-          "score": "0"
-        },
-        {
-          "name": "Strasbourg",
-          "short": "Strasbourg",
-          "logo": "",
-          "score": "0"
-        }
-      ],
-      "venue": "Stade Bernard Gasset No. 7"
-    },
-    {
-      "id": "401888024",
-      "league": "Football",
-      "name": "Lens at Saint-Malo",
-      "date": "2026-12-12T17:00Z",
-      "state": "in",
-      "status": "8'",
-      "teams": [
-        {
-          "name": "Saint-Malo",
-          "short": "Saint-Malo",
+          "name": "Jong Ajax",
+          "short": "Jong Ajax",
           "logo": "",
           "score": "0"
         },
         {
-          "name": "Lens",
-          "short": "Lens",
-          "logo": "",
+          "name": "Ajax Amsterdam",
+          "short": "Ajax",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20796.png",
           "score": "0"
         }
       ],
-      "venue": "Stade de Marville"
+      "venue": "Sportpark De Toekomst"
     },
     {
-      "id": "401885691",
+      "id": "401843507",
       "league": "Football",
-      "name": "Paris Saint-Germain at Toulouse",
-      "date": "2026-12-12T17:00Z",
-      "state": "in",
-      "status": "7'",
-      "teams": [
-        {
-          "name": "Toulouse",
-          "short": "Toulouse",
-          "logo": "",
-          "score": "0"
-        },
-        {
-          "name": "Paris Saint-Germain",
-          "short": "PSG",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19258.png",
-          "score": "0"
-        }
-      ],
-      "venue": "Stadium Municipal de Toulouse"
-    },
-    {
-      "id": "401885599",
-      "league": "Football",
-      "name": "OL Lyonnes at Nantes",
-      "date": "2026-12-12T20:00Z",
+      "name": "Sarpsborg FK at Bodo/Glimt",
+      "date": "2026-12-13T16:00Z",
       "state": "pre",
       "status": "Scheduled",
       "teams": [
         {
-          "name": "Nantes",
-          "short": "Nantes",
-          "logo": "",
+          "name": "Bodo/Glimt",
+          "short": "Bodo/Glimt",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
           "score": "0"
         },
         {
-          "name": "OL Lyonnes",
-          "short": "Lyonnes",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19256.png",
+          "name": "Sarpsborg FK",
+          "short": "Sarpsborg FK",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5002.png",
           "score": "0"
         }
       ],
-      "venue": "Stade de la Beaujoire"
+      "venue": "Aspmyra Stadion"
     },
     {
-      "id": "401878313",
+      "id": "401843509",
       "league": "Football",
-      "name": "St Mirren at Dundee United",
-      "date": "2026-12-12T15:00Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Dundee United",
-          "short": "Dundee Utd",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/264.png",
-          "score": "0"
-        },
-        {
-          "name": "St Mirren",
-          "short": "St Mirren",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/250.png",
-          "score": "2"
-        }
-      ],
-      "venue": "Tannadice Park"
-    },
-    {
-      "id": "401878312",
-      "league": "Football",
-      "name": "Aberdeen at Falkirk",
-      "date": "2026-12-12T15:00Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Falkirk",
-          "short": "Falkirk",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/254.png",
-          "score": "0"
-        },
-        {
-          "name": "Aberdeen",
-          "short": "Aberdeen",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/263.png",
-          "score": "0"
-        }
-      ],
-      "venue": "Falkirk Stadium"
-    },
-    {
-      "id": "401878310",
-      "league": "Football",
-      "name": "Dundee at Kilmarnock",
-      "date": "2026-12-12T15:00Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Kilmarnock",
-          "short": "Kilmarnock",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/260.png",
-          "score": "3"
-        },
-        {
-          "name": "Dundee",
-          "short": "Dundee",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/261.png",
-          "score": "1"
-        }
-      ],
-      "venue": "The BBSP Stadium"
-    },
-    {
-      "id": "401892125",
-      "league": "Football",
-      "name": "Brisbane Roar FC at Central Coast Mariners FC",
-      "date": "2026-12-12T06:00Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Central Coast Mariners FC",
-          "short": "CC Mariners",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5325.png",
-          "score": "0"
-        },
-        {
-          "name": "Brisbane Roar FC",
-          "short": "Brisbane",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5326.png",
-          "score": "1"
-        }
-      ],
-      "venue": "Central Coast Stadium"
-    },
-    {
-      "id": "401892124",
-      "league": "Football",
-      "name": "Newcastle Jets at Melbourne Victory",
-      "date": "2026-12-12T08:40Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Melbourne Victory",
-          "short": "Melbourne V",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5328.png",
-          "score": "2"
-        },
-        {
-          "name": "Newcastle Jets",
-          "short": "Newcastle Jets",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5323.png",
-          "score": "1"
-        }
-      ],
-      "venue": "Melbourne Rectangular Stadium"
-    },
-    {
-      "id": "401913223",
-      "league": "Football",
-      "name": "Wellington Phoenix at Canberra United ",
-      "date": "2026-12-12T06:00Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Canberra United ",
-          "short": "Canberra Utd",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20288.png",
-          "score": "1"
-        },
-        {
-          "name": "Wellington Phoenix",
-          "short": "Wellington",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21133.png",
-          "score": "0"
-        }
-      ],
-      "venue": "McKellar Park"
-    },
-    {
-      "id": "401913222",
-      "league": "Football",
-      "name": "Melbourne City at Perth Glory",
-      "date": "2026-12-12T09:00Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Perth Glory",
-          "short": "Perth Glory",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20282.png",
-          "score": "0"
-        },
-        {
-          "name": "Melbourne City",
-          "short": "Melbourne C",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20280.png",
-          "score": "0"
-        }
-      ],
-      "venue": "Sam Kerr Football Centre"
-    },
-    {
-      "id": "401900855",
-      "league": "Football",
-      "name": "Al Taawoun at Neom SC",
-      "date": "2026-12-12T12:40Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Neom SC",
-          "short": "Neom SC",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/130899.png",
-          "score": "0"
-        },
-        {
-          "name": "Al Taawoun",
-          "short": "Al Taawoun",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18459.png",
-          "score": "0"
-        }
-      ],
-      "venue": "King Khalid Sport City Stadium"
-    },
-    {
-      "id": "401900861",
-      "league": "Football",
-      "name": "Al Hazem at Al Ettifaq",
-      "date": "2026-12-12T14:25Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Al Ettifaq",
-          "short": "Al Ettifaq",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8363.png",
-          "score": "2"
-        },
-        {
-          "name": "Al Hazem",
-          "short": "Al Hazem",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21964.png",
-          "score": "1"
-        }
-      ],
-      "venue": "Prince Mohammed Bin Fahd Stadium"
-    },
-    {
-      "id": "401900858",
-      "league": "Football",
-      "name": "Al Shabab at Al Nassr",
-      "date": "2026-12-12T16:00Z",
-      "state": "in",
-      "status": "46'",
-      "teams": [
-        {
-          "name": "Al Nassr",
-          "short": "Al Nassr",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/817.png",
-          "score": "0"
-        },
-        {
-          "name": "Al Shabab",
-          "short": "Al Shabab",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/793.png",
-          "score": "1"
-        }
-      ],
-      "venue": "Al-Awwal Park"
-    },
-    {
-      "id": "401885373",
-      "league": "Football",
-      "name": "Santa Clara at Estoril",
-      "date": "2026-12-12T15:30Z",
-      "state": "in",
-      "status": "78'",
-      "teams": [
-        {
-          "name": "Estoril",
-          "short": "Estoril",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12216.png",
-          "score": "1"
-        },
-        {
-          "name": "Santa Clara",
-          "short": "Santa Clara",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12215.png",
-          "score": "0"
-        }
-      ],
-      "venue": "Estádio António Coimbra da Mota"
-    },
-    {
-      "id": "401885371",
-      "league": "Football",
-      "name": "Rio Ave at Maritimo",
-      "date": "2026-12-12T18:00Z",
+      "name": "Molde at Fredrikstad",
+      "date": "2026-12-13T16:00Z",
       "state": "pre",
       "status": "Scheduled",
       "teams": [
         {
-          "name": "Maritimo",
-          "short": "Maritimo",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/552.png",
+          "name": "Fredrikstad",
+          "short": "Fredrikstad",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3039.png",
           "score": "0"
         },
         {
-          "name": "Rio Ave",
-          "short": "Rio Ave",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3822.png",
+          "name": "Molde",
+          "short": "Molde",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2715.png",
           "score": "0"
         }
       ],
-      "venue": "Estádio do Marítimo"
+      "venue": "Fredrikstad Stadion"
     },
     {
-      "id": "401885372",
+      "id": "401843513",
       "league": "Football",
-      "name": "Sporting CP at Gil Vicente",
-      "date": "2026-12-12T20:30Z",
+      "name": "Kristiansund BK at IK Start",
+      "date": "2026-12-13T16:00Z",
       "state": "pre",
       "status": "Scheduled",
       "teams": [
         {
-          "name": "Gil Vicente",
-          "short": "Gil Vicente",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3699.png",
+          "name": "IK Start",
+          "short": "IK Start",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6750.png",
           "score": "0"
         },
         {
-          "name": "Sporting CP",
-          "short": "Sporting",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
+          "name": "Kristiansund BK",
+          "short": "Kristiansund",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6672.png",
           "score": "0"
         }
       ],
-      "venue": "Estádio Cidade de Barcelos"
+      "venue": "Sparebanken Sor Arena"
     },
     {
-      "id": "401888221",
+      "id": "401843514",
       "league": "Football",
-      "name": "Kasimpasa at Erzurum BB",
-      "date": "2026-12-12T10:30Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Erzurum BB",
-          "short": "Erzurum",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
-          "score": "0"
-        },
-        {
-          "name": "Kasimpasa",
-          "short": "Kasimpasa",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6870.png",
-          "score": "1"
-        }
-      ],
-      "venue": "Erzurum Kazim Karabekir"
-    },
-    {
-      "id": "401888226",
-      "league": "Football",
-      "name": "Samsunspor at Alanyaspor",
-      "date": "2026-12-12T13:00Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Alanyaspor",
-          "short": "Alanyaspor",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
-          "score": "1"
-        },
-        {
-          "name": "Samsunspor",
-          "short": "Samsunspor",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png",
-          "score": "2"
-        }
-      ],
-      "venue": "Kirbiyik Holding Stadyumu"
-    },
-    {
-      "id": "401888227",
-      "league": "Football",
-      "name": "Galatasaray at Eyupspor",
-      "date": "2026-12-12T16:00Z",
-      "state": "in",
-      "status": "48'",
-      "teams": [
-        {
-          "name": "Eyupspor",
-          "short": "Eyupspor",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
-          "score": "0"
-        },
-        {
-          "name": "Galatasaray",
-          "short": "Galatasaray",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
-          "score": "3"
-        }
-      ],
-      "venue": "Recep Tayyip Erdogan Stadium"
-    },
-    {
-      "id": "401932060",
-      "league": "Football",
-      "name": "Guadalajara at Monterrey",
-      "date": "2026-12-13T01:00Z",
+      "name": "Tromso at Lillestrom",
+      "date": "2026-12-13T16:00Z",
       "state": "pre",
       "status": "Scheduled",
       "teams": [
         {
-          "name": "Monterrey",
-          "short": "Monterrey",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21537.png",
+          "name": "Lillestrom",
+          "short": "Lillestrom",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/987.png",
           "score": "0"
         },
         {
-          "name": "Guadalajara",
-          "short": "Guadalajara",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22416.png",
+          "name": "Tromso",
+          "short": "Tromso",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5270.png",
           "score": "0"
         }
       ],
-      "venue": "Estadio BBVA"
+      "venue": "Arasen Stadion"
     },
     {
-      "id": "401931575",
+      "id": "401843511",
       "league": "Football",
-      "name": "Mamelodi Sundowns at Palmeiras",
-      "date": "2026-12-12T17:00Z",
-      "state": "in",
-      "status": "7'",
-      "teams": [
-        {
-          "name": "Palmeiras",
-          "short": "Palmeiras",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2029.png",
-          "score": "0"
-        },
-        {
-          "name": "Mamelodi Sundowns",
-          "short": "M Sundowns",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7084.png",
-          "score": "0"
-        }
-      ],
-      "venue": "Jassim Bin Hamad Stadium"
-    },
-    {
-      "id": "401933616",
-      "league": "Football",
-      "name": "FC Reipas Lahti at FC Lahti",
-      "date": "2026-12-12T11:00Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "FC Lahti",
-          "short": "FC Lahti",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3885.png",
-          "score": "3"
-        },
-        {
-          "name": "FC Reipas Lahti",
-          "short": "Reipas Lahti",
-          "logo": "",
-          "score": "0"
-        }
-      ],
-      "venue": "Mukkula Hall"
-    },
-    {
-      "id": "401936057",
-      "league": "Football",
-      "name": "KuPS Akatemia at Jippo",
-      "date": "2026-12-12T13:00Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Jippo",
-          "short": "Jippo",
-          "logo": "",
-          "score": "4"
-        },
-        {
-          "name": "KuPS Akatemia",
-          "short": "KuPS Akatemia",
-          "logo": "",
-          "score": "1"
-        }
-      ],
-      "venue": "Hope Areena TN"
-    },
-    {
-      "id": "401938994",
-      "league": "Football",
-      "name": "Rio Verde EC at SE Gama",
-      "date": "2026-12-12T18:00Z",
+      "name": "KFUM Oslo at Rosenborg",
+      "date": "2026-12-13T16:00Z",
       "state": "pre",
       "status": "Scheduled",
       "teams": [
         {
-          "name": "SE Gama",
-          "short": "SE Gama",
-          "logo": "",
+          "name": "Rosenborg",
+          "short": "Rosenborg",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/438.png",
           "score": "0"
         },
         {
-          "name": "Rio Verde EC",
-          "short": "Rio Verde EC",
-          "logo": "",
+          "name": "KFUM Oslo",
+          "short": "KFUM",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22165.png",
           "score": "0"
         }
       ],
-      "venue": "Bezerrão"
+      "venue": "Lerkendal Stadion"
     },
     {
-      "id": "401939214",
+      "id": "401843512",
       "league": "Football",
-      "name": "Falcon at ASA",
-      "date": "2026-12-12T18:15Z",
+      "name": "Valerenga at Sandefjord",
+      "date": "2026-12-13T16:00Z",
       "state": "pre",
       "status": "Scheduled",
       "teams": [
         {
-          "name": "ASA",
-          "short": "ASA",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6196.png",
+          "name": "Sandefjord",
+          "short": "Sandefjord",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3279.png",
           "score": "0"
         },
         {
-          "name": "Falcon",
-          "short": "Falcon",
-          "logo": "",
+          "name": "Vålerenga",
+          "short": "Valerenga",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2791.png",
           "score": "0"
         }
       ],
-      "venue": "CT Noel Alves"
-    },
-    {
-      "id": "401878923",
-      "league": "Football",
-      "name": "Lommel SK at KV Kortrijk",
-      "date": "2026-12-12T15:00Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "KV Kortrijk",
-          "short": "KV Kortrijk",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5786.png",
-          "score": "1"
-        },
-        {
-          "name": "Lommel SK",
-          "short": "Lommel SK",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22269.png",
-          "score": "1"
-        }
-      ],
-      "venue": "Guldensporenstadion"
-    },
-    {
-      "id": "401878922",
-      "league": "Football",
-      "name": "Antwerp at RAAL La Louvière",
-      "date": "2026-12-12T17:15Z",
-      "state": "pre",
-      "status": "Scheduled",
-      "teams": [
-        {
-          "name": "RAAL La Louvière",
-          "short": "La Louvière",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131235.png",
-          "score": "0"
-        },
-        {
-          "name": "Antwerp",
-          "short": "Antwerp",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17544.png",
-          "score": "0"
-        }
-      ],
-      "venue": "Easi Arena"
-    },
-    {
-      "id": "401878921",
-      "league": "Football",
-      "name": "Cercle Brugge KSV at Waasland-Beveren",
-      "date": "2026-12-12T19:45Z",
-      "state": "pre",
-      "status": "Scheduled",
-      "teams": [
-        {
-          "name": "Waasland-Beveren",
-          "short": "Waasland-Beveren",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13450.png",
-          "score": "0"
-        },
-        {
-          "name": "Cercle Brugge KSV",
-          "short": "Cercle Brugge",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3610.png",
-          "score": "0"
-        }
-      ],
-      "venue": "Freethielstadion"
-    },
-    {
-      "id": "401878920",
-      "league": "Football",
-      "name": "Standard Liege at Zulte-Waregem",
-      "date": "2026-12-12T19:45Z",
-      "state": "pre",
-      "status": "Scheduled",
-      "teams": [
-        {
-          "name": "Zulte-Waregem",
-          "short": "Zulte-Waregem",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4691.png",
-          "score": "0"
-        },
-        {
-          "name": "Standard Liege",
-          "short": "Standard Liege",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/559.png",
-          "score": "0"
-        }
-      ],
-      "venue": "Elindus Arena"
-    },
-    {
-      "id": "401883089",
-      "league": "Football",
-      "name": "Ceuta at Leganés",
-      "date": "2026-12-12T13:00Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Leganés",
-          "short": "Leganés",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17534.png",
-          "score": "3"
-        },
-        {
-          "name": "Ceuta",
-          "short": "Ceuta",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5404.png",
-          "score": "3"
-        }
-      ],
-      "venue": "Estadio Municipal de Butarque"
-    },
-    {
-      "id": "401883093",
-      "league": "Football",
-      "name": "CD Sabadell at Cádiz",
-      "date": "2026-12-12T15:15Z",
-      "state": "in",
-      "status": "90'+4'",
-      "teams": [
-        {
-          "name": "Cádiz",
-          "short": "Cádiz",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3842.png",
-          "score": "2"
-        },
-        {
-          "name": "CD Sabadell",
-          "short": "CD Sabadell",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11487.png",
-          "score": "2"
-        }
-      ],
-      "venue": "Nuevo Mirandilla"
-    },
-    {
-      "id": "401882288",
-      "league": "Football",
-      "name": "Real Sociedad II at Real Oviedo",
-      "date": "2026-12-12T17:30Z",
-      "state": "pre",
-      "status": "Scheduled",
-      "teams": [
-        {
-          "name": "Real Oviedo",
-          "short": "Real Oviedo",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/92.png",
-          "score": "0"
-        },
-        {
-          "name": "Real Sociedad II",
-          "short": "Real Sociedad II",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20983.png",
-          "score": "0"
-        }
-      ],
-      "venue": "Estadio Carlos Tartiere"
-    },
-    {
-      "id": "401883301",
-      "league": "Football",
-      "name": "RC Celta Fortuna at Las Palmas",
-      "date": "2026-12-12T20:00Z",
-      "state": "pre",
-      "status": "Scheduled",
-      "teams": [
-        {
-          "name": "Las Palmas",
-          "short": "Las Palmas",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/98.png",
-          "score": "0"
-        },
-        {
-          "name": "RC Celta Fortuna",
-          "short": "Celta Fortuna",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131858.png",
-          "score": "0"
-        }
-      ],
-      "venue": "Estadio Gran Canaria"
-    },
-    {
-      "id": "401885029",
-      "league": "Football",
-      "name": "SV Darmstadt 98 at Hertha Berlin",
-      "date": "2026-12-12T12:00Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Hertha Berlin",
-          "short": "Hertha",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/129.png",
-          "score": "1"
-        },
-        {
-          "name": "SV Darmstadt 98",
-          "short": "Darmstadt",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3812.png",
-          "score": "1"
-        }
-      ],
-      "venue": "Olympic Stadium Berlin"
-    },
-    {
-      "id": "401885026",
-      "league": "Football",
-      "name": "Hannover 96 at Holstein Kiel",
-      "date": "2026-12-12T12:00Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Holstein Kiel",
-          "short": "Holstein Kiel",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7884.png",
-          "score": "4"
-        },
-        {
-          "name": "Hannover 96",
-          "short": "Hannover",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2428.png",
-          "score": "0"
-        }
-      ],
-      "venue": "Holstein-Stadion"
-    },
-    {
-      "id": "401885023",
-      "league": "Football",
-      "name": "Karlsruher SC at TSV Eintracht Braunschweig",
-      "date": "2026-12-12T12:00Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "TSV Eintracht Braunschweig",
-          "short": "E Braunschweig",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3067.png",
-          "score": "4"
-        },
-        {
-          "name": "Karlsruher SC",
-          "short": "Karlsruher",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4471.png",
-          "score": "2"
-        }
-      ],
-      "venue": "Eintracht-Stadion"
-    },
-    {
-      "id": "401885027",
-      "league": "Football",
-      "name": "Energie Cottbus at Dynamo Dresden",
-      "date": "2026-12-12T19:30Z",
-      "state": "pre",
-      "status": "Scheduled",
-      "teams": [
-        {
-          "name": "Dynamo Dresden",
-          "short": "D Dresden",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7017.png",
-          "score": "0"
-        },
-        {
-          "name": "Energie Cottbus",
-          "short": "Cottbus",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/123.png",
-          "score": "0"
-        }
-      ],
-      "venue": "Rudolf Harbig Stadium"
-    },
-    {
-      "id": "401899496",
-      "league": "Football",
-      "name": "Padova at Juve Stabia",
-      "date": "2026-12-12T14:00Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Juve Stabia",
-          "short": "Juve Stabia",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3975.png",
-          "score": "2"
-        },
-        {
-          "name": "Padova",
-          "short": "Padova",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3952.png",
-          "score": "1"
-        }
-      ],
-      "venue": "Romeo Menti di Castellammare"
-    },
-    {
-      "id": "401899495",
-      "league": "Football",
-      "name": "Benevento at Mantova",
-      "date": "2026-12-12T14:00Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Mantova",
-          "short": "Mantova",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3991.png",
-          "score": "1"
-        },
-        {
-          "name": "Benevento",
-          "short": "Benevento",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4059.png",
-          "score": "1"
-        }
-      ],
-      "venue": "Stadio Danilo Martelli"
-    },
-    {
-      "id": "401899493",
-      "league": "Football",
-      "name": "Ascoli at Pisa",
-      "date": "2026-12-12T14:00Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Pisa",
-          "short": "Pisa",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3956.png",
-          "score": "1"
-        },
-        {
-          "name": "Ascoli",
-          "short": "Ascoli",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3346.png",
-          "score": "1"
-        }
-      ],
-      "venue": "Arena Garibaldi - Stadio Romeo Anconetani"
-    },
-    {
-      "id": "401899498",
-      "league": "Football",
-      "name": "Palermo at Cesena",
-      "date": "2026-12-12T16:15Z",
-      "state": "in",
-      "status": "HT",
-      "teams": [
-        {
-          "name": "Cesena",
-          "short": "Cesena",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3337.png",
-          "score": "0"
-        },
-        {
-          "name": "Palermo",
-          "short": "Palermo",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2923.png",
-          "score": "0"
-        }
-      ],
-      "venue": "Estadio Dino Manuzzi"
-    },
-    {
-      "id": "401899492",
-      "league": "Football",
-      "name": "Vicenza at Sampdoria",
-      "date": "2026-12-12T18:30Z",
-      "state": "pre",
-      "status": "Scheduled",
-      "teams": [
-        {
-          "name": "Sampdoria",
-          "short": "Sampdoria",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2734.png",
-          "score": "0"
-        },
-        {
-          "name": "Vicenza",
-          "short": "Vicenza",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/120.png",
-          "score": "0"
-        }
-      ],
-      "venue": "Stadio Luigi Ferraris"
-    },
-    {
-      "id": "401876667",
-      "league": "Football",
-      "name": "Saint-Étienne at Pau",
-      "date": "2026-12-12T13:00Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Pau",
-          "short": "Pau",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10678.png",
-          "score": "3"
-        },
-        {
-          "name": "Saint-Étienne",
-          "short": "St. Étienne",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/178.png",
-          "score": "3"
-        }
-      ],
-      "venue": "Nouste Camp"
-    },
-    {
-      "id": "401876666",
-      "league": "Football",
-      "name": "Grenoble at Red Star FC 93",
-      "date": "2026-12-12T13:00Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Red Star FC 93",
-          "short": "Red Star FC ",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11884.png",
-          "score": "1"
-        },
-        {
-          "name": "Grenoble",
-          "short": "Grenoble",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6994.png",
-          "score": "0"
-        }
-      ],
-      "venue": "Stade Bauer"
-    },
-    {
-      "id": "401876670",
-      "league": "Football",
-      "name": "Stade de Reims at Metz",
-      "date": "2026-12-12T19:00Z",
-      "state": "pre",
-      "status": "Scheduled",
-      "teams": [
-        {
-          "name": "Metz",
-          "short": "Metz",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/177.png",
-          "score": "0"
-        },
-        {
-          "name": "Stade de Reims",
-          "short": "Reims",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3243.png",
-          "score": "0"
-        }
-      ],
-      "venue": "Stade Saint-Symphorien"
-    },
-    {
-      "id": "401881727",
-      "league": "Football",
-      "name": "SC Rheindorf Altach at WSG Swarovski Tirol",
-      "date": "2026-12-12T16:00Z",
-      "state": "in",
-      "status": "52'",
-      "teams": [
-        {
-          "name": "WSG Swarovski Tirol",
-          "short": "Swarovski Tirol",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18794.png",
-          "score": "0"
-        },
-        {
-          "name": "SC Rheindorf Altach",
-          "short": "SC Rheindorf",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4405.png",
-          "score": "1"
-        }
-      ],
-      "venue": "Tivoli Stadion Tirol"
-    },
-    {
-      "id": "401881729",
-      "league": "Football",
-      "name": "SV Josko Ried at Rapid Vienna",
-      "date": "2026-12-12T18:30Z",
-      "state": "pre",
-      "status": "Scheduled",
-      "teams": [
-        {
-          "name": "Rapid Vienna",
-          "short": "Rapid Vienna",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/519.png",
-          "score": "0"
-        },
-        {
-          "name": "SV Josko Ried",
-          "short": "SV Josko Ried",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3759.png",
-          "score": "0"
-        }
-      ],
-      "venue": "Allianz Stadion"
-    },
-    {
-      "id": "401896804",
-      "league": "Football",
-      "name": "Panetolikos at Kalamata",
-      "date": "2026-12-12T15:00Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Kalamata",
-          "short": "Kalamata",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132429.png",
-          "score": "2"
-        },
-        {
-          "name": "Panetolikos",
-          "short": "Panetolikos",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11431.png",
-          "score": "1"
-        }
-      ],
-      "venue": "Dimotiko Gipedo Neapolis Nikaias"
-    },
-    {
-      "id": "401896803",
-      "league": "Football",
-      "name": "Aris at Iraklis",
-      "date": "2026-12-12T15:30Z",
-      "state": "in",
-      "status": "81'",
-      "teams": [
-        {
-          "name": "Iraklis",
-          "short": "Iraklis",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2575.png",
-          "score": "1"
-        },
-        {
-          "name": "Aris",
-          "short": "Aris",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11553.png",
-          "score": "2"
-        }
-      ],
-      "venue": "Kaftanzoglio Ethniko Stadio"
-    },
-    {
-      "id": "401896710",
-      "league": "Football",
-      "name": "Asteras Tripoli at Levadiakos",
-      "date": "2026-12-12T16:30Z",
-      "state": "in",
-      "status": "37'",
-      "teams": [
-        {
-          "name": "Levadiakos",
-          "short": "Levadiakos",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5276.png",
-          "score": "0"
-        },
-        {
-          "name": "Asteras Tripoli",
-          "short": "Asteras Trip",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8354.png",
-          "score": "1"
-        }
-      ],
-      "venue": "Levadia Municipal Stadium"
-    },
-    {
-      "id": "401880705",
-      "league": "Football",
-      "name": "Reading at Burton Albion",
-      "date": "2026-12-12T12:30Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Burton Albion",
-          "short": "Burton Albion",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2567.png",
-          "score": "2"
-        },
-        {
-          "name": "Reading",
-          "short": "Reading",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/338.png",
-          "score": "5"
-        }
-      ],
-      "venue": "Pirelli Stadium"
-    },
-    {
-      "id": "401880062",
-      "league": "Football",
-      "name": "Stockport County at Stevenage",
-      "date": "2026-12-12T12:30Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Stevenage",
-          "short": "Stevenage",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/285.png",
-          "score": "1"
-        },
-        {
-          "name": "Stockport County",
-          "short": "Stockport",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/400.png",
-          "score": "1"
-        }
-      ],
-      "venue": "Lamex Stadium"
-    },
-    {
-      "id": "401880706",
-      "league": "Football",
-      "name": "AFC Wimbledon at Bradford City",
-      "date": "2026-12-12T15:00Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Bradford City",
-          "short": "Bradford",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/387.png",
-          "score": "2"
-        },
-        {
-          "name": "AFC Wimbledon",
-          "short": "Wimbledon",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3802.png",
-          "score": "1"
-        }
-      ],
-      "venue": "Valley Parade"
-    },
-    {
-      "id": "401880704",
-      "league": "Football",
-      "name": "Bromley at Doncaster Rovers",
-      "date": "2026-12-12T15:00Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Doncaster Rovers",
-          "short": "Doncaster",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/279.png",
-          "score": "1"
-        },
-        {
-          "name": "Bromley",
-          "short": "Bromley",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3129.png",
-          "score": "1"
-        }
-      ],
-      "venue": "Eco-Power Stadium"
-    },
-    {
-      "id": "401880703",
-      "league": "Football",
-      "name": "Leyton Orient at Huddersfield Town",
-      "date": "2026-12-12T15:00Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Huddersfield Town",
-          "short": "Huddersfield",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/335.png",
-          "score": "1"
-        },
-        {
-          "name": "Leyton Orient",
-          "short": "Leyton Orient",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/309.png",
-          "score": "0"
-        }
-      ],
-      "venue": "John Smith's Stadium"
+      "venue": "Jotun Arena"
     }
   ]
 }
