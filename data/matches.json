@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T03:23:21.656824+00:00",
+  "updated_at": "2026-12-16T14:42:11.308864+00:00",
   "count": 53,
   "items": [
     {
@@ -812,8 +812,8 @@
       "league": "Football",
       "name": "Al Kholood at Al Fateh",
       "date": "2026-12-16T14:30Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "12'",
       "teams": [
         {
           "name": "Al Fateh",
@@ -881,8 +881,8 @@
       "league": "Football",
       "name": "Mafra at Vianense",
       "date": "2026-12-16T14:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "39'",
       "teams": [
         {
           "name": "Vianense",
@@ -949,9 +949,9 @@
       "id": "401942558",
       "league": "Football",
       "name": "Atlante at Atlético de San Luis",
-      "date": "2026-12-16T20:00Z",
+      "date": "2026-12-16T22:00Z",
       "state": "pre",
-      "status": "TBD",
+      "status": "Scheduled",
       "teams": [
         {
           "name": "Atlético de San Luis",
@@ -1042,14 +1042,14 @@
       "league": "Football",
       "name": "Kashiwa Reysol at Gamba Osaka",
       "date": "2026-12-16T10:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Gamba Osaka",
           "short": "Gamba Osaka",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7102.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Kashiwa Reysol",
@@ -1065,14 +1065,14 @@
       "league": "Football",
       "name": "Machida Zelvia at Kashima Antlers",
       "date": "2026-12-16T10:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Kashima Antlers",
           "short": "Kashima",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7115.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Machida Zelvia",
@@ -1109,7 +1109,7 @@
     {
       "id": "401915250",
       "league": "Football",
-      "name": "Cartaginés at Alajuelense",
+      "name": "Sporting San José at Alajuelense",
       "date": "2026-12-17T02:00Z",
       "state": "pre",
       "status": "Scheduled",
@@ -1121,9 +1121,9 @@
           "score": "0"
         },
         {
-          "name": "Cartaginés",
-          "short": "Cartaginés",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7239.png",
+          "name": "Sporting San José",
+          "short": "Spr. San José",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20705.png",
           "score": "0"
         }
       ],
@@ -1134,14 +1134,14 @@
       "league": "Football",
       "name": "Inter Kashi at Chennaiyin FC",
       "date": "2026-12-16T11:30Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Chennaiyin FC",
           "short": "Chennaiyin",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18000.png",
-          "score": "0"
+          "score": "2"
         },
         {
           "name": "Inter Kashi",
@@ -1157,8 +1157,8 @@
       "league": "Football",
       "name": "Sporting Club Delhi at Odisha FC",
       "date": "2026-12-16T14:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "41'",
       "teams": [
         {
           "name": "Odisha FC",
@@ -1180,8 +1180,8 @@
       "league": "Football",
       "name": "Orlando Pirates at Richards Bay FC",
       "date": "2026-12-16T13:30Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "53'",
       "teams": [
         {
           "name": "Richards Bay FC",
