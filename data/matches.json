@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T05:33:02.584280+00:00",
+  "updated_at": "2026-12-19T11:22:12.218548+00:00",
   "count": 100,
   "items": [
     {
@@ -1295,8 +1295,8 @@
       "league": "Football",
       "name": "Western Sydney Wanderers FC at Brisbane Roar FC",
       "date": "2026-12-19T06:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Brisbane Roar FC",
@@ -1308,7 +1308,7 @@
           "name": "Western Sydney Wanderers FC",
           "short": "Western Sydney",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13696.png",
-          "score": "0"
+          "score": "3"
         }
       ],
       "venue": "Dolphin Stadium"
@@ -1318,8 +1318,8 @@
       "league": "Football",
       "name": "Melbourne Victory at Melbourne City FC",
       "date": "2026-12-19T08:40Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Melbourne City FC",
@@ -1341,8 +1341,8 @@
       "league": "Football",
       "name": "Melbourne Victory  at Melbourne City",
       "date": "2026-12-19T05:55Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Melbourne City",
@@ -1354,7 +1354,7 @@
           "name": "Melbourne Victory ",
           "short": "Melbourne V",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20284.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Melbourne Rectangular Stadium"
@@ -1364,14 +1364,14 @@
       "league": "Football",
       "name": "Newcastle Jets  at Canberra United ",
       "date": "2026-12-19T06:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Canberra United ",
           "short": "Canberra Utd",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20288.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Newcastle Jets ",
@@ -1387,8 +1387,8 @@
       "league": "Football",
       "name": "Western Sydney  at Perth Glory",
       "date": "2026-12-19T11:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "22'",
       "teams": [
         {
           "name": "Perth Glory",
@@ -1479,14 +1479,14 @@
       "league": "Football",
       "name": "Eyupspor at Konyaspor",
       "date": "2026-12-19T10:30Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "HT",
       "teams": [
         {
           "name": "Konyaspor",
           "short": "Konyaspor",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7648.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Eyupspor",
@@ -1547,7 +1547,7 @@
       "id": "401937514",
       "league": "Football",
       "name": "KTP at FC Lahti",
-      "date": "2026-12-19T12:15Z",
+      "date": "2026-12-19T13:00Z",
       "state": "pre",
       "status": "Scheduled",
       "teams": [
@@ -1564,13 +1564,13 @@
           "score": "0"
         }
       ],
-      "venue": "Mukkula Hall"
+      "venue": ""
     },
     {
       "id": "401936049",
       "league": "Football",
       "name": "Mikkelin Palloilijat at Jippo",
-      "date": "2026-12-19T13:00Z",
+      "date": "2026-12-19T13:15Z",
       "state": "pre",
       "status": "Scheduled",
       "teams": [
@@ -1611,6 +1611,29 @@
         }
       ],
       "venue": "Estadio El Encanto"
+    },
+    {
+      "id": "401939365",
+      "league": "Football",
+      "name": "América Mineiro at Democrata SL",
+      "date": "2026-12-19T18:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Democrata SL",
+          "short": "Democrata SL",
+          "logo": "",
+          "score": "0"
+        },
+        {
+          "name": "América Mineiro",
+          "short": "América-MG",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6154.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Estádio Joaquim Henrique Nogueira"
     },
     {
       "id": "401939213",
@@ -1726,29 +1749,6 @@
         }
       ],
       "venue": "CAR (Centro de Alto Rendimiento)"
-    },
-    {
-      "id": "401939365",
-      "league": "Football",
-      "name": "América Mineiro at Democrata SL",
-      "date": "2026-12-19T20:00Z",
-      "state": "pre",
-      "status": "TBD",
-      "teams": [
-        {
-          "name": "Democrata SL",
-          "short": "Democrata SL",
-          "logo": "",
-          "score": "0"
-        },
-        {
-          "name": "América Mineiro",
-          "short": "América-MG",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6154.png",
-          "score": "0"
-        }
-      ],
-      "venue": "Estádio Joaquim Henrique Nogueira"
     },
     {
       "id": "401878915",
