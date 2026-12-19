@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T19:37:07.894003+00:00",
+  "updated_at": "2026-12-19T22:43:09.550245+00:00",
   "count": 100,
   "items": [
     {
@@ -191,14 +191,14 @@
       "league": "Football",
       "name": "Real Sociedad at Barcelona",
       "date": "2026-12-19T20:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Barcelona",
           "short": "Barcelona",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-          "score": "0"
+          "score": "3"
         },
         {
           "name": "Real Sociedad",
@@ -375,8 +375,8 @@
       "league": "Football",
       "name": "Juventus at AS Roma",
       "date": "2026-12-19T19:45Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "AS Roma",
@@ -388,7 +388,7 @@
           "name": "Juventus",
           "short": "Juventus",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
-          "score": "0"
+          "score": "3"
         }
       ],
       "venue": "Olimpico"
@@ -697,8 +697,8 @@
       "league": "Football",
       "name": "Paris Saint-Germain at Saint-Pierre Milizac",
       "date": "2026-12-19T20:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Saint-Pierre Milizac",
@@ -710,7 +710,7 @@
           "name": "Paris Saint-Germain",
           "short": "PSG",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
-          "score": "0"
+          "score": "6"
         }
       ],
       "venue": "Stade Francis-Le Blé"
@@ -743,8 +743,8 @@
       "league": "Football",
       "name": "Sparta Rotterdam at Fortuna Sittard",
       "date": "2026-12-19T17:45Z",
-      "state": "in",
-      "status": "90'+4'",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Fortuna Sittard",
@@ -766,8 +766,8 @@
       "league": "Football",
       "name": "Heerenveen at FC Utrecht",
       "date": "2026-12-19T20:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "FC Utrecht",
@@ -1042,8 +1042,8 @@
       "league": "Football",
       "name": "Real Madrid at CD Argual",
       "date": "2026-12-19T18:00Z",
-      "state": "in",
-      "status": "78'",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "CD Argual",
@@ -1157,14 +1157,14 @@
       "league": "Football",
       "name": "FC Fleury 91 at OL Lyonnes",
       "date": "2026-12-19T20:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "OL Lyonnes",
           "short": "Lyonnes",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19256.png",
-          "score": "0"
+          "score": "5"
         },
         {
           "name": "FC Fleury 91",
@@ -1410,8 +1410,8 @@
       "league": "Football",
       "name": "Gil Vicente at Alverca",
       "date": "2026-12-19T18:00Z",
-      "state": "in",
-      "status": "71'",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Alverca",
@@ -1423,7 +1423,7 @@
           "name": "Gil Vicente",
           "short": "Gil Vicente",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3699.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Complexo Desportivo FC Alverca"
@@ -1433,20 +1433,20 @@
       "league": "Football",
       "name": "Casa Pia at Arouca",
       "date": "2026-12-19T20:30Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Arouca",
           "short": "Arouca",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/15784.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Casa Pia",
           "short": "Casa Pia",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21581.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Estádio Municipal de Arouca"
@@ -1617,20 +1617,20 @@
       "league": "Football",
       "name": "URT at SE Gama",
       "date": "2026-12-19T18:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "SE Gama",
           "short": "SE Gama",
           "logo": "",
-          "score": "0"
+          "score": "2"
         },
         {
           "name": "URT",
           "short": "URT",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18399.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Bezerrão"
@@ -1640,14 +1640,14 @@
       "league": "Football",
       "name": "CRB at SC Penedense",
       "date": "2026-12-19T18:15Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "SC Penedense",
           "short": "Penedense",
           "logo": "",
-          "score": "0"
+          "score": "2"
         },
         {
           "name": "CRB",
@@ -1778,20 +1778,20 @@
       "league": "Football",
       "name": "RAAL La Louvière at Lommel SK",
       "date": "2026-12-19T19:45Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Lommel SK",
           "short": "Lommel SK",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22269.png",
-          "score": "0"
+          "score": "3"
         },
         {
           "name": "RAAL La Louvière",
           "short": "La Louvière",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131235.png",
-          "score": "0"
+          "score": "3"
         }
       ],
       "venue": "Soeverein Stadion"
@@ -1801,20 +1801,20 @@
       "league": "Football",
       "name": "Racing Genk at Royal Charleroi SC",
       "date": "2026-12-19T19:45Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Royal Charleroi SC",
           "short": "Royal Charleroi",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3616.png",
-          "score": "0"
+          "score": "2"
         },
         {
           "name": "Racing Genk",
           "short": "Genk",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/938.png",
-          "score": "0"
+          "score": "3"
         }
       ],
       "venue": "Stade du Pays de Charleroi"
@@ -1916,20 +1916,20 @@
       "league": "Football",
       "name": "Real Valladolid at Almería",
       "date": "2026-12-19T20:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Almería",
           "short": "Almería",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6832.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Real Valladolid",
           "short": "Valladolid",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/95.png",
-          "score": "0"
+          "score": "3"
         }
       ],
       "venue": "Power Horse Stadium"
@@ -2008,20 +2008,20 @@
       "league": "Football",
       "name": "1. FC Magdeburg at VfL Bochum",
       "date": "2026-12-19T19:30Z",
-      "state": "in",
-      "status": "7'",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "VfL Bochum",
           "short": "Bochum",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/121.png",
-          "score": "0"
+          "score": "2"
         },
         {
           "name": "1. FC Magdeburg",
           "short": "Magdeburg",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10382.png",
-          "score": "0"
+          "score": "3"
         }
       ],
       "venue": "Vonovia Ruhrstadion"
@@ -2169,8 +2169,8 @@
       "league": "Football",
       "name": "Modena at Ascoli",
       "date": "2026-12-19T18:30Z",
-      "state": "in",
-      "status": "HT",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Ascoli",
@@ -2238,14 +2238,14 @@
       "league": "Football",
       "name": "Atromitos at Kifisia",
       "date": "2026-12-19T18:00Z",
-      "state": "in",
-      "status": "75'",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Kifisia",
           "short": "Kifisia",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21969.png",
-          "score": "1"
+          "score": "2"
         },
         {
           "name": "Atromitos",
