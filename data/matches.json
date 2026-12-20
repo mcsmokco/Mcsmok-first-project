@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T18:06:47.561350+00:00",
+  "updated_at": "2026-12-20T21:50:04.201966+00:00",
   "count": 97,
   "items": [
     {
@@ -76,8 +76,8 @@
       "league": "Football",
       "name": "Manchester United at Arsenal",
       "date": "2026-12-20T16:30Z",
-      "state": "in",
-      "status": "77'",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Arsenal",
@@ -145,14 +145,14 @@
       "league": "Football",
       "name": "Elche at Alavés",
       "date": "2026-12-20T17:30Z",
-      "state": "in",
-      "status": "35'",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Alavés",
           "short": "Alavés",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-          "score": "0"
+          "score": "2"
         },
         {
           "name": "Elche",
@@ -168,14 +168,14 @@
       "league": "Football",
       "name": "Levante at Getafe",
       "date": "2026-12-20T17:30Z",
-      "state": "in",
-      "status": "35'",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Getafe",
           "short": "Getafe",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Levante",
@@ -191,8 +191,8 @@
       "league": "Football",
       "name": "Real Madrid at Deportivo",
       "date": "2026-12-20T20:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "90'+1'",
       "teams": [
         {
           "name": "Deportivo",
@@ -204,7 +204,7 @@
           "name": "Real Madrid",
           "short": "Real Madrid",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-          "score": "0"
+          "score": "3"
         }
       ],
       "venue": "Riazor"
@@ -237,20 +237,20 @@
       "league": "Football",
       "name": "TSG Hoffenheim at 1. FC Union Berlin",
       "date": "2026-12-20T16:30Z",
-      "state": "in",
-      "status": "78'",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "1. FC Union Berlin",
           "short": "Union Berlin",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "TSG Hoffenheim",
           "short": "Hoffenheim",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
-          "score": "4"
+          "score": "5"
         }
       ],
       "venue": "Stadion An der Alten Försterei"
@@ -260,20 +260,20 @@
       "league": "Football",
       "name": "Borussia Mönchengladbach at Schalke 04",
       "date": "2026-12-20T18:30Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Schalke 04",
           "short": "Schalke",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
-          "score": "0"
+          "score": "2"
         },
         {
           "name": "Borussia Mönchengladbach",
           "short": "Gladbach",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Veltins Arena"
@@ -352,8 +352,8 @@
       "league": "Football",
       "name": "Udinese at Genoa",
       "date": "2026-12-20T17:00Z",
-      "state": "in",
-      "status": "49'",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Genoa",
@@ -365,7 +365,7 @@
           "name": "Udinese",
           "short": "Udinese",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
-          "score": "0"
+          "score": "2"
         }
       ],
       "venue": "Stadio Luigi Ferraris"
@@ -375,20 +375,20 @@
       "league": "Football",
       "name": "Napoli at Atalanta",
       "date": "2026-12-20T19:45Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Atalanta",
           "short": "Atalanta",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
-          "score": "0"
+          "score": "2"
         },
         {
           "name": "Napoli",
           "short": "Napoli",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
-          "score": "0"
+          "score": "2"
         }
       ],
       "venue": "New Balance Arena"
@@ -628,14 +628,14 @@
       "league": "Football",
       "name": "Anglet Genets at Bressuire",
       "date": "2026-12-20T16:30Z",
-      "state": "in",
-      "status": "78'",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Bressuire",
           "short": "Bressuire",
           "logo": "",
-          "score": "1"
+          "score": "2"
         },
         {
           "name": "Anglet Genets",
@@ -651,8 +651,8 @@
       "league": "Football",
       "name": "Concarneau at FC Fleury 91",
       "date": "2026-12-20T16:30Z",
-      "state": "in",
-      "status": "74'",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "FC Fleury 91",
@@ -664,7 +664,7 @@
           "name": "Concarneau",
           "short": "Concarneau",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7718.png",
-          "score": "1"
+          "score": "2"
         }
       ],
       "venue": "Stade Robert Bobin"
@@ -674,8 +674,8 @@
       "league": "Football",
       "name": "Racing Besancon at Pays de Saint-Omer",
       "date": "2026-12-20T16:30Z",
-      "state": "in",
-      "status": "77'",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Pays de Saint-Omer",
@@ -697,8 +697,8 @@
       "league": "Football",
       "name": "AS Monaco at Riviera",
       "date": "2026-12-20T16:30Z",
-      "state": "in",
-      "status": "76'",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Riviera",
@@ -710,7 +710,7 @@
           "name": "AS Monaco",
           "short": "Monaco",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
-          "score": "5"
+          "score": "6"
         }
       ],
       "venue": "Stade Charles Ehrmann"
@@ -720,14 +720,14 @@
       "league": "Football",
       "name": "Bourg-Peronnas at US Marseille Endoume",
       "date": "2026-12-20T16:30Z",
-      "state": "in",
-      "status": "75'",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "US Marseille Endoume",
           "short": "US Marseille",
           "logo": "",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Bourg-Peronnas",
@@ -743,14 +743,14 @@
       "league": "Football",
       "name": "Reipertswiller at Lens",
       "date": "2026-12-20T20:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Lens",
           "short": "Lens",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
-          "score": "0"
+          "score": "2"
         },
         {
           "name": "Reipertswiller",
@@ -858,14 +858,14 @@
       "league": "Football",
       "name": "PEC Zwolle at PSV Eindhoven",
       "date": "2026-12-20T19:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "PSV Eindhoven",
           "short": "PSV",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "PEC Zwolle",
@@ -973,8 +973,8 @@
       "league": "Football",
       "name": "Barcelona at Dux Logroño",
       "date": "2026-12-20T19:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Dux Logroño",
@@ -986,7 +986,7 @@
           "name": "Barcelona",
           "short": "Barcelona",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20091.png",
-          "score": "0"
+          "score": "5"
         }
       ],
       "venue": "Las Gaunas"
@@ -1111,20 +1111,20 @@
       "league": "Football",
       "name": "Maritimo at Estrela",
       "date": "2026-12-20T18:00Z",
-      "state": "in",
-      "status": "4'",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Estrela",
           "short": "Estrela",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21610.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Maritimo",
           "short": "Maritimo",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/552.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Estádio José Gomes"
@@ -1134,8 +1134,8 @@
       "league": "Football",
       "name": "Vitória de Guimaraes at Santa Clara",
       "date": "2026-12-20T20:30Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "63'",
       "teams": [
         {
           "name": "Santa Clara",
@@ -1318,8 +1318,8 @@
       "league": "Football",
       "name": "Club Brugge at Union St.-Gilloise",
       "date": "2026-12-20T17:30Z",
-      "state": "in",
-      "status": "34'",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Union St.-Gilloise",
@@ -1331,7 +1331,7 @@
           "name": "Club Brugge",
           "short": "Club Brugge",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
-          "score": "1"
+          "score": "2"
         }
       ],
       "venue": "Stade Joseph Marien"
@@ -1341,20 +1341,20 @@
       "league": "Football",
       "name": "KAA Gent at KVC Westerlo",
       "date": "2026-12-20T18:15Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "KVC Westerlo",
           "short": "Westerlo",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/606.png",
-          "score": "0"
+          "score": "3"
         },
         {
           "name": "KAA Gent",
           "short": "KAA Gent",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3611.png",
-          "score": "0"
+          "score": "2"
         }
       ],
       "venue": "Het Kuipje"
@@ -1410,14 +1410,14 @@
       "league": "Football",
       "name": "Cádiz at FC Andorra",
       "date": "2026-12-20T17:30Z",
-      "state": "in",
-      "status": "35'",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "FC Andorra",
           "short": "FC Andorra",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20179.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Cádiz",
@@ -1433,14 +1433,14 @@
       "league": "Football",
       "name": "Leganés at Sporting Gijón",
       "date": "2026-12-20T17:30Z",
-      "state": "in",
-      "status": "36'",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Sporting Gijón",
           "short": "Gijón",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3788.png",
-          "score": "2"
+          "score": "3"
         },
         {
           "name": "Leganés",
@@ -1456,14 +1456,14 @@
       "league": "Football",
       "name": "Granada at Castellón",
       "date": "2026-12-20T20:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "90'+2'",
       "teams": [
         {
           "name": "Castellón",
           "short": "Castellón",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4438.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Granada",
@@ -1571,8 +1571,8 @@
       "league": "Football",
       "name": "Virtus Entella at Palermo",
       "date": "2026-12-20T16:15Z",
-      "state": "in",
-      "status": "90'",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Palermo",
@@ -1640,14 +1640,14 @@
       "league": "Football",
       "name": "Kalamata at OFI Crete",
       "date": "2026-12-20T16:30Z",
-      "state": "in",
-      "status": "79'",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "OFI Crete",
           "short": "OFI Crete",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1010.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Kalamata",
@@ -1663,8 +1663,8 @@
       "league": "Football",
       "name": "AEK Athens at Aris",
       "date": "2026-12-20T17:30Z",
-      "state": "in",
-      "status": "35'",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Aris",
@@ -1870,8 +1870,8 @@
       "league": "Football",
       "name": "Camioneros at Arsenal Sarandi",
       "date": "2026-12-20T20:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "82'",
       "teams": [
         {
           "name": "Arsenal Sarandi",
@@ -1883,7 +1883,7 @@
           "name": "Camioneros",
           "short": "Camioneros",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18662.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Julio Humberto Grondona"
@@ -1893,14 +1893,14 @@
       "league": "Football",
       "name": "Mineros Potosí at ABB",
       "date": "2026-12-20T19:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "ABB",
           "short": "ABB",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/130875.png",
-          "score": "0"
+          "score": "3"
         },
         {
           "name": "Mineros Potosí",
@@ -2123,20 +2123,20 @@
       "league": "Football",
       "name": "Club Sportif Sfaxien at USM Alger",
       "date": "2026-12-20T19:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "USM Alger",
           "short": "USM Alger",
           "logo": "",
-          "score": "0"
+          "score": "2"
         },
         {
           "name": "Club Sportif Sfaxien",
           "short": "Club Sportif",
           "logo": "",
-          "score": "0"
+          "score": "2"
         }
       ],
       "venue": "Stade du 5 Juillet"
