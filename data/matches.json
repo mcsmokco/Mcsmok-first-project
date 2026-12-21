@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T16:30:37.870639+00:00",
+  "updated_at": "2026-12-21T23:23:25.228775+00:00",
   "count": 12,
   "items": [
     {
@@ -7,8 +7,8 @@
       "league": "Football",
       "name": "Aston Villa at Chelsea",
       "date": "2026-12-21T20:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Chelsea",
@@ -20,7 +20,7 @@
           "name": "Aston Villa",
           "short": "Aston Villa",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-          "score": "0"
+          "score": "2"
         }
       ],
       "venue": "Stamford Bridge"
@@ -30,20 +30,20 @@
       "league": "Football",
       "name": "Real Betis at Athletic Club",
       "date": "2026-12-21T20:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Athletic Club",
           "short": "Athletic",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-          "score": "0"
+          "score": "2"
         },
         {
           "name": "Real Betis",
           "short": "Betis",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "San Mamés"
@@ -76,8 +76,8 @@
       "league": "Football",
       "name": "Al Hilal at Al Riyadh",
       "date": "2026-12-21T14:45Z",
-      "state": "in",
-      "status": "85'",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Al Riyadh",
@@ -99,20 +99,20 @@
       "league": "Football",
       "name": "Al Shabab at Al Ittihad",
       "date": "2026-12-21T17:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Al Ittihad",
           "short": "Al Ittihad",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png",
-          "score": "0"
+          "score": "4"
         },
         {
           "name": "Al Shabab",
           "short": "Al Shabab",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/793.png",
-          "score": "0"
+          "score": "4"
         }
       ],
       "venue": "Prince Abdullah Al-Faisal Stadium"
@@ -122,20 +122,20 @@
       "league": "Football",
       "name": "Benfica at Rio Ave",
       "date": "2026-12-21T18:45Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Rio Ave",
           "short": "Rio Ave",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3822.png",
-          "score": "0"
+          "score": "2"
         },
         {
           "name": "Benfica",
           "short": "Benfica",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
-          "score": "0"
+          "score": "5"
         }
       ],
       "venue": "Estádio do Rio Ave"
@@ -145,20 +145,20 @@
       "league": "Football",
       "name": "FC Porto at FC Famalicao",
       "date": "2026-12-21T20:45Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "FC Famalicao",
           "short": "FC Famalicao",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12698.png",
-          "score": "0"
+          "score": "3"
         },
         {
           "name": "FC Porto",
           "short": "FC Porto",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
-          "score": "0"
+          "score": "4"
         }
       ],
       "venue": "Estádio Municipal 22 de Junho"
@@ -168,8 +168,8 @@
       "league": "Football",
       "name": "Kocaelispor at Trabzonspor",
       "date": "2026-12-21T17:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Trabzonspor",
@@ -181,7 +181,7 @@
           "name": "Kocaelispor",
           "short": "Kocaelispor",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/995.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Papara Park"
@@ -191,20 +191,20 @@
       "league": "Football",
       "name": "Eldense at RC Celta Fortuna",
       "date": "2026-12-21T19:30Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "RC Celta Fortuna",
           "short": "Celta Fortuna",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131858.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Eldense",
           "short": "Eldense",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7320.png",
-          "score": "0"
+          "score": "3"
         }
       ],
       "venue": "Balaidos"
@@ -214,14 +214,14 @@
       "league": "Football",
       "name": "Kongsvinger at Hamarkameratene",
       "date": "2026-12-21T17:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Hamarkameratene",
           "short": "Hamarkameratene",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21380.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Kongsvinger",
