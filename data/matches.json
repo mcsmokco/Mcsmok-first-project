@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T06:44:39.096800+00:00",
+  "updated_at": "2026-12-21T16:30:37.870639+00:00",
   "count": 12,
   "items": [
     {
@@ -53,20 +53,20 @@
       "league": "Football",
       "name": "Central Coast Mariners FC at Macarthur FC",
       "date": "2026-12-21T08:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Macarthur FC",
           "short": "Macarthur",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19340.png",
-          "score": "0"
+          "score": "2"
         },
         {
           "name": "Central Coast Mariners FC",
           "short": "CC Mariners",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5325.png",
-          "score": "0"
+          "score": "3"
         }
       ],
       "venue": "Campbelltown Sports Stadium"
@@ -76,8 +76,8 @@
       "league": "Football",
       "name": "Al Hilal at Al Riyadh",
       "date": "2026-12-21T14:45Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "85'",
       "teams": [
         {
           "name": "Al Riyadh",
@@ -89,7 +89,7 @@
           "name": "Al Hilal",
           "short": "Al Hilal",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
-          "score": "0"
+          "score": "4"
         }
       ],
       "venue": "Prince Faisal bin Fahd Stadium"
@@ -237,14 +237,14 @@
       "league": "Football",
       "name": "Inter Kashi at Mumbai City FC",
       "date": "2026-12-21T14:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Mumbai City FC",
           "short": "Mumbai City ",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18002.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Inter Kashi",
@@ -260,8 +260,8 @@
       "league": "Football",
       "name": "Chanmari FC at Bengaluru United FC",
       "date": "2026-12-21T10:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Bengaluru United FC",
@@ -273,7 +273,7 @@
           "name": "Chanmari FC",
           "short": "Chanmari",
           "logo": "",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Bangalore Football Stadium"
