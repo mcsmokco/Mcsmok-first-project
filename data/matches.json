@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T04:26:57.707713+00:00",
+  "updated_at": "2026-12-23T11:43:50.426281+00:00",
   "count": 16,
   "items": [
     {
@@ -95,29 +95,6 @@
       "venue": "Centro de Treinamento Maravilha do Contorno"
     },
     {
-      "id": "401942560",
-      "league": "Football",
-      "name": "Club Jaiba Brava at Atlético de San Luis",
-      "date": "2026-12-23T20:00Z",
-      "state": "pre",
-      "status": "TBD",
-      "teams": [
-        {
-          "name": "Atlético de San Luis",
-          "short": "Atl. San Luis",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/15720.png",
-          "score": "0"
-        },
-        {
-          "name": "Club Jaiba Brava",
-          "short": "Jaiba Brava",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10131.png",
-          "score": "0"
-        }
-      ],
-      "venue": "Estadio Libertad Financiera"
-    },
-    {
       "id": "401943277",
       "league": "Football",
       "name": "Monsoon at Caxias do Sul",
@@ -164,52 +141,6 @@
       "venue": "Estádio Divino Garcia Rosa"
     },
     {
-      "id": "401942555",
-      "league": "Football",
-      "name": "Necaxa at Puebla",
-      "date": "2026-12-23T20:00Z",
-      "state": "pre",
-      "status": "TBD",
-      "teams": [
-        {
-          "name": "Puebla",
-          "short": "Puebla",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/231.png",
-          "score": "0"
-        },
-        {
-          "name": "Necaxa",
-          "short": "Necaxa",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/229.png",
-          "score": "0"
-        }
-      ],
-      "venue": "CAR (Centro de Alto Rendimiento)"
-    },
-    {
-      "id": "401942562",
-      "league": "Football",
-      "name": "Atlante at Querétaro",
-      "date": "2026-12-23T20:00Z",
-      "state": "pre",
-      "status": "TBD",
-      "teams": [
-        {
-          "name": "Querétaro",
-          "short": "Queretaro",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/222.png",
-          "score": "0"
-        },
-        {
-          "name": "Atlante",
-          "short": "Atlante",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/226.png",
-          "score": "0"
-        }
-      ],
-      "venue": ""
-    },
-    {
       "id": "401944366",
       "league": "Football",
       "name": "Cruz Azul Hidalgo at Santos",
@@ -231,6 +162,75 @@
         }
       ],
       "venue": "Estadio Corona"
+    },
+    {
+      "id": "401942560",
+      "league": "Football",
+      "name": "Club Jaiba Brava at Atlético de San Luis",
+      "date": "2026-12-23T21:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Atlético de San Luis",
+          "short": "Atl. San Luis",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/15720.png",
+          "score": "0"
+        },
+        {
+          "name": "Club Jaiba Brava",
+          "short": "Jaiba Brava",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10131.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Estadio Libertad Financiera"
+    },
+    {
+      "id": "401942562",
+      "league": "Football",
+      "name": "Atlante at Querétaro",
+      "date": "2026-12-23T21:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Querétaro",
+          "short": "Queretaro",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/222.png",
+          "score": "0"
+        },
+        {
+          "name": "Atlante",
+          "short": "Atlante",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/226.png",
+          "score": "0"
+        }
+      ],
+      "venue": ""
+    },
+    {
+      "id": "401942555",
+      "league": "Football",
+      "name": "Necaxa at Puebla",
+      "date": "2026-12-23T21:30Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Puebla",
+          "short": "Puebla",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/231.png",
+          "score": "0"
+        },
+        {
+          "name": "Necaxa",
+          "short": "Necaxa",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/229.png",
+          "score": "0"
+        }
+      ],
+      "venue": "CAR (Centro de Alto Rendimiento)"
     },
     {
       "id": "401942563",
