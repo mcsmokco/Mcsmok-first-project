@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T18:33:08.745366+00:00",
+  "updated_at": "2026-12-23T23:37:33.627570+00:00",
   "count": 16,
   "items": [
     {
@@ -76,23 +76,46 @@
       "league": "Football",
       "name": "Quinho FC at Botafogo PB",
       "date": "2026-12-23T18:30Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Botafogo PB",
           "short": "Botafogo PB",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17317.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Quinho FC",
           "short": "Quinho",
           "logo": "",
-          "score": "0"
+          "score": "2"
         }
       ],
       "venue": "Centro de Treinamento Maravilha do Contorno"
+    },
+    {
+      "id": "401944366",
+      "league": "Football",
+      "name": "Cruz Azul Hidalgo at Santos",
+      "date": "2026-12-23T18:30Z",
+      "state": "post",
+      "status": "FT",
+      "teams": [
+        {
+          "name": "Santos",
+          "short": "Santos",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/225.png",
+          "score": "2"
+        },
+        {
+          "name": "Cruz Azul Hidalgo",
+          "short": "CA Hidalgo",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9371.png",
+          "score": "2"
+        }
+      ],
+      "venue": "Estadio Corona"
     },
     {
       "id": "401943277",
@@ -141,35 +164,12 @@
       "venue": "Estádio Divino Garcia Rosa"
     },
     {
-      "id": "401944366",
-      "league": "Football",
-      "name": "Cruz Azul Hidalgo at Santos",
-      "date": "2026-12-23T20:00Z",
-      "state": "pre",
-      "status": "TBD",
-      "teams": [
-        {
-          "name": "Santos",
-          "short": "Santos",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/225.png",
-          "score": "0"
-        },
-        {
-          "name": "Cruz Azul Hidalgo",
-          "short": "CA Hidalgo",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9371.png",
-          "score": "0"
-        }
-      ],
-      "venue": "Estadio Corona"
-    },
-    {
       "id": "401942560",
       "league": "Football",
       "name": "Club Jaiba Brava at Atlético de San Luis",
       "date": "2026-12-23T21:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Atlético de San Luis",
@@ -214,8 +214,8 @@
       "league": "Football",
       "name": "Necaxa at Puebla",
       "date": "2026-12-23T21:30Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Puebla",
@@ -260,8 +260,8 @@
       "league": "Football",
       "name": "AEK Athens at Olympiacos",
       "date": "2026-12-23T18:00Z",
-      "state": "in",
-      "status": "33'",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Olympiacos",
@@ -273,7 +273,7 @@
           "name": "AEK Athens",
           "short": "AEK Athens",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Georgios Karaiskakis Stadium"
@@ -283,8 +283,8 @@
       "league": "Football",
       "name": "Inverness Caledonian Thistle at Arbroath",
       "date": "2026-12-23T19:30Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Arbroath",
@@ -296,7 +296,7 @@
           "name": "Inverness Caledonian Thistle",
           "short": "Inverness CT",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/253.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Gayfield Park"
@@ -306,14 +306,14 @@
       "league": "Football",
       "name": "Greenock Morton at Ayr United",
       "date": "2026-12-23T19:45Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Ayr United",
           "short": "Ayr",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/248.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Greenock Morton",
