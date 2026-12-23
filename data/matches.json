@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T11:43:50.426281+00:00",
+  "updated_at": "2026-12-23T18:33:08.745366+00:00",
   "count": 16,
   "items": [
     {
@@ -53,14 +53,14 @@
       "league": "Football",
       "name": "Gremio Prudente at Maringá",
       "date": "2026-12-23T13:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Maringá",
           "short": "Maringá",
           "logo": "",
-          "score": "0"
+          "score": "2"
         },
         {
           "name": "Gremio Prudente",
@@ -260,14 +260,14 @@
       "league": "Football",
       "name": "AEK Athens at Olympiacos",
       "date": "2026-12-23T18:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "33'",
       "teams": [
         {
           "name": "Olympiacos",
           "short": "Olympiacos",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/435.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "AEK Athens",
