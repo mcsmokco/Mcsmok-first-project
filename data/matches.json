@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T10:27:13.342682+00:00",
+  "updated_at": "2026-12-26T16:34:38.375872+00:00",
   "count": 72,
   "items": [
     {
@@ -7,14 +7,14 @@
       "league": "Football",
       "name": "Leeds United at Aston Villa",
       "date": "2026-12-26T12:30Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Aston Villa",
           "short": "Aston Villa",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-          "score": "0"
+          "score": "2"
         },
         {
           "name": "Leeds United",
@@ -30,8 +30,8 @@
       "league": "Football",
       "name": "Sunderland at Everton",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "75'",
       "teams": [
         {
           "name": "Everton",
@@ -43,7 +43,7 @@
           "name": "Sunderland",
           "short": "Sunderland",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-          "score": "0"
+          "score": "2"
         }
       ],
       "venue": "Hill Dickinson Stadium"
@@ -53,8 +53,8 @@
       "league": "Football",
       "name": "Brighton & Hove Albion at Fulham",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "76'",
       "teams": [
         {
           "name": "Fulham",
@@ -66,7 +66,7 @@
           "name": "Brighton & Hove Albion",
           "short": "Brighton",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-          "score": "0"
+          "score": "3"
         }
       ],
       "venue": "Craven Cottage"
@@ -76,8 +76,8 @@
       "league": "Football",
       "name": "Brentford at Ipswich Town",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "76'",
       "teams": [
         {
           "name": "Ipswich Town",
@@ -99,14 +99,14 @@
       "league": "Football",
       "name": "AFC Bournemouth at Tottenham Hotspur",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "77'",
       "teams": [
         {
           "name": "Tottenham Hotspur",
           "short": "Spurs",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "AFC Bournemouth",
@@ -168,20 +168,20 @@
       "league": "Football",
       "name": "Burnley at Bolton Wanderers",
       "date": "2026-12-26T12:30Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Bolton Wanderers",
           "short": "Bolton",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/358.png",
-          "score": "0"
+          "score": "2"
         },
         {
           "name": "Burnley",
           "short": "Burnley",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/379.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Toughsheet Community Stadium"
@@ -191,14 +191,14 @@
       "league": "Football",
       "name": "Middlesbrough at Sheffield United",
       "date": "2026-12-26T12:30Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Sheffield United",
           "short": "Sheffield Utd",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/398.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Middlesbrough",
@@ -214,8 +214,8 @@
       "league": "Football",
       "name": "Birmingham City at Blackburn Rovers",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "76'",
       "teams": [
         {
           "name": "Blackburn Rovers",
@@ -227,7 +227,7 @@
           "name": "Birmingham City",
           "short": "Birmingham",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/392.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Ewood Park"
@@ -237,8 +237,8 @@
       "league": "Football",
       "name": "Millwall at Cardiff City",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "77'",
       "teams": [
         {
           "name": "Cardiff City",
@@ -250,7 +250,7 @@
           "name": "Millwall",
           "short": "Millwall",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/391.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Cardiff City Stadium"
@@ -260,20 +260,20 @@
       "league": "Football",
       "name": "Southampton at Charlton Athletic",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "74'",
       "teams": [
         {
           "name": "Charlton Athletic",
           "short": "Charlton",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/372.png",
-          "score": "0"
+          "score": "2"
         },
         {
           "name": "Southampton",
           "short": "Southampton",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/376.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "The Valley"
@@ -283,8 +283,8 @@
       "league": "Football",
       "name": "West Bromwich Albion at Lincoln City",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "77'",
       "teams": [
         {
           "name": "Lincoln City",
@@ -306,20 +306,20 @@
       "league": "Football",
       "name": "Watford at Portsmouth",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "76'",
       "teams": [
         {
           "name": "Portsmouth",
           "short": "Portsmouth",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/385.png",
-          "score": "0"
+          "score": "3"
         },
         {
           "name": "Watford",
           "short": "Watford",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/395.png",
-          "score": "0"
+          "score": "2"
         }
       ],
       "venue": "Fratton Park"
@@ -329,8 +329,8 @@
       "league": "Football",
       "name": "Derby County at Preston North End",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "74'",
       "teams": [
         {
           "name": "Preston North End",
@@ -342,7 +342,7 @@
           "name": "Derby County",
           "short": "Derby",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/374.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Deepdale"
@@ -352,8 +352,8 @@
       "league": "Football",
       "name": "Bristol City at Queens Park Rangers",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "79'",
       "teams": [
         {
           "name": "Queens Park Rangers",
@@ -375,20 +375,20 @@
       "league": "Football",
       "name": "Wrexham at Stoke City",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "75'",
       "teams": [
         {
           "name": "Stoke City",
           "short": "Stoke",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/336.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Wrexham",
           "short": "Wrexham",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/352.png",
-          "score": "0"
+          "score": "2"
         }
       ],
       "venue": "bet365 Stadium"
@@ -398,20 +398,20 @@
       "league": "Football",
       "name": "Norwich City at West Ham United",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "73'",
       "teams": [
         {
           "name": "West Ham United",
           "short": "West Ham",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Norwich City",
           "short": "Norwich City",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/381.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "London Stadium"
@@ -421,20 +421,20 @@
       "league": "Football",
       "name": "Swansea City at Wolverhampton Wanderers",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "77'",
       "teams": [
         {
           "name": "Wolverhampton Wanderers",
           "short": "Wolves",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/380.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Swansea City",
           "short": "Swansea",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/318.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Molineux Stadium"
@@ -444,8 +444,8 @@
       "league": "Football",
       "name": "Motherwell at Celtic",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "78'",
       "teams": [
         {
           "name": "Celtic",
@@ -467,20 +467,20 @@
       "league": "Football",
       "name": "St Mirren at Dundee",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "76'",
       "teams": [
         {
           "name": "Dundee",
           "short": "Dundee",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/261.png",
-          "score": "0"
+          "score": "2"
         },
         {
           "name": "St Mirren",
           "short": "St Mirren",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/250.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "The Scot Foam Stadium at Dens Park"
@@ -490,8 +490,8 @@
       "league": "Football",
       "name": "Dundee United at Falkirk",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "77'",
       "teams": [
         {
           "name": "Falkirk",
@@ -503,7 +503,7 @@
           "name": "Dundee United",
           "short": "Dundee Utd",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/264.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Falkirk Stadium"
@@ -513,20 +513,20 @@
       "league": "Football",
       "name": "Aberdeen at St Johnstone",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "75'",
       "teams": [
         {
           "name": "St Johnstone",
           "short": "St Johnstone",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/267.png",
-          "score": "0"
+          "score": "2"
         },
         {
           "name": "Aberdeen",
           "short": "Aberdeen",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/263.png",
-          "score": "0"
+          "score": "2"
         }
       ],
       "venue": "McDiarmid Park"
@@ -559,8 +559,8 @@
       "league": "Football",
       "name": "Newcastle Jets at Western Sydney Wanderers FC",
       "date": "2026-12-26T08:40Z",
-      "state": "in",
-      "status": "90'",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Western Sydney Wanderers FC",
@@ -605,20 +605,20 @@
       "league": "Football",
       "name": "Royal Charleroi SC at Club Brugge",
       "date": "2026-12-26T12:30Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Club Brugge",
           "short": "Club Brugge",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
-          "score": "0"
+          "score": "2"
         },
         {
           "name": "Royal Charleroi SC",
           "short": "Royal Charleroi",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3616.png",
-          "score": "0"
+          "score": "2"
         }
       ],
       "venue": "Jan Breydel Stadium"
@@ -628,8 +628,8 @@
       "league": "Football",
       "name": "Cercle Brugge KSV at KV Kortrijk",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "70'",
       "teams": [
         {
           "name": "KV Kortrijk",
@@ -641,7 +641,7 @@
           "name": "Cercle Brugge KSV",
           "short": "Cercle Brugge",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3610.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Guldensporenstadion"
@@ -720,8 +720,8 @@
       "league": "Football",
       "name": "Juve Stabia at US Avellino",
       "date": "2026-12-26T16:15Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "17'",
       "teams": [
         {
           "name": "US Avellino",
@@ -743,8 +743,8 @@
       "league": "Football",
       "name": "Stockport County at Bradford City",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "77'",
       "teams": [
         {
           "name": "Bradford City",
@@ -756,7 +756,7 @@
           "name": "Stockport County",
           "short": "Stockport",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/400.png",
-          "score": "0"
+          "score": "2"
         }
       ],
       "venue": "Valley Parade"
@@ -766,14 +766,14 @@
       "league": "Football",
       "name": "Sheffield Wednesday at Burton Albion",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "77'",
       "teams": [
         {
           "name": "Burton Albion",
           "short": "Burton Albion",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2567.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Sheffield Wednesday",
@@ -789,14 +789,14 @@
       "league": "Football",
       "name": "Wigan Athletic at Doncaster Rovers",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "72'",
       "teams": [
         {
           "name": "Doncaster Rovers",
           "short": "Doncaster",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/279.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Wigan Athletic",
@@ -812,20 +812,20 @@
       "league": "Football",
       "name": "Blackpool at Huddersfield Town",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "76'",
       "teams": [
         {
           "name": "Huddersfield Town",
           "short": "Huddersfield",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/335.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Blackpool",
           "short": "Blackpool",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/346.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "John Smith's Stadium"
@@ -835,20 +835,20 @@
       "league": "Football",
       "name": "AFC Wimbledon at Leicester City",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "78'",
       "teams": [
         {
           "name": "Leicester City",
           "short": "Leicester",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/375.png",
-          "score": "0"
+          "score": "2"
         },
         {
           "name": "AFC Wimbledon",
           "short": "Wimbledon",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3802.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "King Power Stadium"
@@ -858,14 +858,14 @@
       "league": "Football",
       "name": "Bromley at Luton Town",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "75'",
       "teams": [
         {
           "name": "Luton Town",
           "short": "Luton",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/301.png",
-          "score": "0"
+          "score": "5"
         },
         {
           "name": "Bromley",
@@ -881,8 +881,8 @@
       "league": "Football",
       "name": "Barnsley at Mansfield Town",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "77'",
       "teams": [
         {
           "name": "Mansfield Town",
@@ -894,7 +894,7 @@
           "name": "Barnsley",
           "short": "Barnsley",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/397.png",
-          "score": "0"
+          "score": "2"
         }
       ],
       "venue": "One Call Stadium"
@@ -904,20 +904,20 @@
       "league": "Football",
       "name": "Leyton Orient at Milton Keynes Dons",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "72'",
       "teams": [
         {
           "name": "Milton Keynes Dons",
           "short": "MK Dons",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/390.png",
-          "score": "0"
+          "score": "2"
         },
         {
           "name": "Leyton Orient",
           "short": "Leyton Orient",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/309.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Stadium MK"
@@ -927,14 +927,14 @@
       "league": "Football",
       "name": "Cambridge United at Notts County",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "78'",
       "teams": [
         {
           "name": "Notts County",
           "short": "Notts County",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/340.png",
-          "score": "0"
+          "score": "2"
         },
         {
           "name": "Cambridge United",
@@ -950,8 +950,8 @@
       "league": "Football",
       "name": "Plymouth Argyle at Oxford United",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "77'",
       "teams": [
         {
           "name": "Oxford United",
@@ -963,7 +963,7 @@
           "name": "Plymouth Argyle",
           "short": "Plymouth",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/307.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "The Kassam Stadium"
@@ -973,20 +973,20 @@
       "league": "Football",
       "name": "Wycombe Wanderers at Peterborough United",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "76'",
       "teams": [
         {
           "name": "Peterborough United",
           "short": "Peterborough",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/342.png",
-          "score": "0"
+          "score": "2"
         },
         {
           "name": "Wycombe Wanderers",
           "short": "Wycombe",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/344.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "London Road Stadium"
@@ -996,8 +996,8 @@
       "league": "Football",
       "name": "Reading at Stevenage",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "77'",
       "teams": [
         {
           "name": "Stevenage",
@@ -1009,7 +1009,7 @@
           "name": "Reading",
           "short": "Reading",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/338.png",
-          "score": "0"
+          "score": "2"
         }
       ],
       "venue": "Lamex Stadium"
@@ -1019,14 +1019,14 @@
       "league": "Football",
       "name": "Colchester United at Barnet",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "78'",
       "teams": [
         {
           "name": "Barnet",
           "short": "Barnet",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/280.png",
-          "score": "0"
+          "score": "2"
         },
         {
           "name": "Colchester United",
@@ -1042,20 +1042,20 @@
       "league": "Football",
       "name": "Walsall at Bristol Rovers",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "73'",
       "teams": [
         {
           "name": "Bristol Rovers",
           "short": "Bristol Rovers",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/308.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Walsall",
           "short": "Walsall",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/401.png",
-          "score": "0"
+          "score": "2"
         }
       ],
       "venue": "Memorial Stadium"
@@ -1065,20 +1065,20 @@
       "league": "Football",
       "name": "Port Vale at Cheltenham Town",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "77'",
       "teams": [
         {
           "name": "Cheltenham Town",
           "short": "Cheltenham",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/320.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Port Vale",
           "short": "Port Vale",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/348.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "The Completely-Suzuki Stadium"
@@ -1088,14 +1088,14 @@
       "league": "Football",
       "name": "Northampton Town at Chesterfield",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "77'",
       "teams": [
         {
           "name": "Chesterfield",
           "short": "Chesterfield",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/343.png",
-          "score": "0"
+          "score": "3"
         },
         {
           "name": "Northampton Town",
@@ -1111,20 +1111,20 @@
       "league": "Football",
       "name": "Gillingham at Crawley Town",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "75'",
       "teams": [
         {
           "name": "Crawley Town",
           "short": "Crawley",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2594.png",
-          "score": "0"
+          "score": "2"
         },
         {
           "name": "Gillingham",
           "short": "Gillingham",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/389.png",
-          "score": "0"
+          "score": "2"
         }
       ],
       "venue": "Broadfield Stadium"
@@ -1134,8 +1134,8 @@
       "league": "Football",
       "name": "Newport County at Exeter City",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "77'",
       "teams": [
         {
           "name": "Exeter City",
@@ -1147,53 +1147,30 @@
           "name": "Newport County",
           "short": "Newport",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/635.png",
-          "score": "0"
+          "score": "2"
         }
       ],
       "venue": "St James Park"
-    },
-    {
-      "id": "401880694",
-      "league": "Football",
-      "name": "Crewe Alexandra at Fleetwood Town",
-      "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
-      "teams": [
-        {
-          "name": "Fleetwood Town",
-          "short": "Fleetwood Town",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3891.png",
-          "score": "0"
-        },
-        {
-          "name": "Crewe Alexandra",
-          "short": "Crewe",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/396.png",
-          "score": "0"
-        }
-      ],
-      "venue": "Highbury Stadium"
     },
     {
       "id": "401880693",
       "league": "Football",
       "name": "York City at Oldham Athletic",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "75'",
       "teams": [
         {
           "name": "Oldham Athletic",
           "short": "Oldham",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/332.png",
-          "score": "0"
+          "score": "5"
         },
         {
           "name": "York City",
           "short": "York City",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/315.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Boundary Park"
@@ -1203,20 +1180,20 @@
       "league": "Football",
       "name": "Rochdale at Rotherham United",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "HT",
       "teams": [
         {
           "name": "Rotherham United",
           "short": "Rotherham",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/402.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Rochdale",
           "short": "Rochdale",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/303.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "AESSEAL New York Stadium"
@@ -1226,20 +1203,20 @@
       "league": "Football",
       "name": "Grimsby Town at Salford City",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "77'",
       "teams": [
         {
           "name": "Salford City",
           "short": "Salford City",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4703.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Grimsby Town",
           "short": "Grimsby",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/386.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Peninsula Stadium"
@@ -1249,8 +1226,8 @@
       "league": "Football",
       "name": "Swindon Town at Shrewsbury Town",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "75'",
       "teams": [
         {
           "name": "Shrewsbury Town",
@@ -1262,7 +1239,7 @@
           "name": "Swindon Town",
           "short": "Swindon",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/341.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "The Croud Meadow"
@@ -1272,14 +1249,14 @@
       "league": "Football",
       "name": "Accrington Stanley at Tranmere Rovers",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "77'",
       "teams": [
         {
           "name": "Tranmere Rovers",
           "short": "Tranmere",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/345.png",
-          "score": "0"
+          "score": "3"
         },
         {
           "name": "Accrington Stanley",
@@ -1291,24 +1268,47 @@
       "venue": "Prenton Park"
     },
     {
+      "id": "401880694",
+      "league": "Football",
+      "name": "Crewe Alexandra at Fleetwood Town",
+      "date": "2026-12-26T15:30Z",
+      "state": "in",
+      "status": "48'",
+      "teams": [
+        {
+          "name": "Fleetwood Town",
+          "short": "Fleetwood Town",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3891.png",
+          "score": "1"
+        },
+        {
+          "name": "Crewe Alexandra",
+          "short": "Crewe",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/396.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Highbury Stadium"
+    },
+    {
       "id": "401889135",
       "league": "Football",
       "name": "Woking at Aldershot Town",
       "date": "2026-12-26T12:30Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Aldershot Town",
           "short": "Aldershot",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/632.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Woking",
           "short": "Woking",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/290.png",
-          "score": "0"
+          "score": "2"
         }
       ],
       "venue": "The EBB Stadium"
@@ -1318,14 +1318,14 @@
       "league": "Football",
       "name": "Worthing at Eastleigh",
       "date": "2026-12-26T12:30Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Eastleigh",
           "short": "Eastleigh",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3897.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Worthing",
@@ -1341,8 +1341,8 @@
       "league": "Football",
       "name": "AFC Fylde at Barrow",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "Postponed",
       "teams": [
         {
           "name": "Barrow",
@@ -1364,20 +1364,20 @@
       "league": "Football",
       "name": "Wealdstone at Boreham Wood",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "76'",
       "teams": [
         {
           "name": "Boreham Wood",
           "short": "Boreham Wood",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2595.png",
-          "score": "0"
+          "score": "2"
         },
         {
           "name": "Wealdstone",
           "short": "Wealdstone",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3887.png",
-          "score": "0"
+          "score": "2"
         }
       ],
       "venue": "Meadow Park"
@@ -1387,20 +1387,20 @@
       "league": "Football",
       "name": "Carlisle United at Gateshead",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "75'",
       "teams": [
         {
           "name": "Gateshead",
           "short": "Gateshead",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3138.png",
-          "score": "0"
+          "score": "2"
         },
         {
           "name": "Carlisle United",
           "short": "Carlisle",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/322.png",
-          "score": "0"
+          "score": "3"
         }
       ],
       "venue": "Gateshead International Stadium"
@@ -1410,20 +1410,20 @@
       "league": "Football",
       "name": "FC Halifax Town at Harrogate Town",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "77'",
       "teams": [
         {
           "name": "Harrogate Town",
           "short": "Harrogate",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19262.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "FC Halifax Town",
           "short": "Halifax",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/312.png",
-          "score": "0"
+          "score": "2"
         }
       ],
       "venue": "EnviroVent Stadium"
@@ -1433,20 +1433,20 @@
       "league": "Football",
       "name": "Boston United at Hartlepool United",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "74'",
       "teams": [
         {
           "name": "Hartlepool United",
           "short": "Hartlepool",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/323.png",
-          "score": "0"
+          "score": "3"
         },
         {
           "name": "Boston United",
           "short": "Boston Utd",
           "logo": "",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "The Suit Direct Stadium"
@@ -1456,8 +1456,8 @@
       "league": "Football",
       "name": "Forest Green Rovers at Kidderminster Harriers",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "78'",
       "teams": [
         {
           "name": "Kidderminster Harriers",
@@ -1469,7 +1469,7 @@
           "name": "Forest Green Rovers",
           "short": "Forest Green",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/282.png",
-          "score": "0"
+          "score": "2"
         }
       ],
       "venue": "Aggborough Stadium"
@@ -1479,8 +1479,8 @@
       "league": "Football",
       "name": "Altrincham at Scunthorpe United",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "74'",
       "teams": [
         {
           "name": "Scunthorpe United",
@@ -1502,20 +1502,20 @@
       "league": "Football",
       "name": "Tamworth at Solihull Moors",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "75'",
       "teams": [
         {
           "name": "Solihull Moors",
           "short": "Solihull",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13061.png",
-          "score": "0"
+          "score": "3"
         },
         {
           "name": "Tamworth",
           "short": "Tamworth",
           "logo": "",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "ARMCO Areana"
@@ -1525,20 +1525,20 @@
       "league": "Football",
       "name": "AFC Hornchurch at Southend United",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "76'",
       "teams": [
         {
           "name": "Southend United",
           "short": "Southend Utd",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/310.png",
-          "score": "0"
+          "score": "2"
         },
         {
           "name": "AFC Hornchurch",
           "short": "Hornchurh",
           "logo": "",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Roots Hall"
@@ -1548,14 +1548,14 @@
       "league": "Football",
       "name": "Sutton United at Yeovil Town",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "74'",
       "teams": [
         {
           "name": "Yeovil Town",
           "short": "Yeovil",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/284.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Sutton United",
@@ -1571,8 +1571,8 @@
       "league": "Football",
       "name": "Raith Rovers at Dunfermline Athletic",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "70'",
       "teams": [
         {
           "name": "Dunfermline Athletic",
@@ -1594,20 +1594,20 @@
       "league": "Football",
       "name": "Stenhousemuir at Livingston",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "75'",
       "teams": [
         {
           "name": "Livingston",
           "short": "Livingston",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/259.png",
-          "score": "0"
+          "score": "3"
         },
         {
           "name": "Stenhousemuir",
           "short": "Stenhousem'r",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/405.png",
-          "score": "0"
+          "score": "2"
         }
       ],
       "venue": "Tony Macaroni Arena"
@@ -1617,20 +1617,20 @@
       "league": "Football",
       "name": "Queen's Park at Partick Thistle",
       "date": "2026-12-26T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "79'",
       "teams": [
         {
           "name": "Partick Thistle",
           "short": "Partick",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/247.png",
-          "score": "0"
+          "score": "3"
         },
         {
           "name": "Queen's Park",
           "short": "Queen's Park",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/422.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Firhill Stadium"
