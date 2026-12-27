@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T13:47:01.858083+00:00",
+  "updated_at": "2026-12-27T18:40:45.335254+00:00",
   "count": 23,
   "items": [
     {
@@ -7,20 +7,20 @@
       "league": "Football",
       "name": "Chelsea at Coventry City",
       "date": "2026-12-27T14:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Coventry City",
           "short": "Coventry",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Chelsea",
           "short": "Chelsea",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-          "score": "0"
+          "score": "3"
         }
       ],
       "venue": "Coventry Building Society Arena"
@@ -30,14 +30,14 @@
       "league": "Football",
       "name": "Nottingham Forest at Manchester United",
       "date": "2026-12-27T16:30Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Manchester United",
           "short": "Man Utd",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-          "score": "0"
+          "score": "2"
         },
         {
           "name": "Nottingham Forest",
@@ -99,8 +99,8 @@
       "league": "Football",
       "name": "Hibernian at Heart of Midlothian",
       "date": "2026-12-27T12:00Z",
-      "state": "in",
-      "status": "86'",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Heart of Midlothian",
@@ -191,14 +191,14 @@
       "league": "Football",
       "name": "Estrela at Santa Clara",
       "date": "2026-12-27T15:30Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Santa Clara",
           "short": "Santa Clara",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12215.png",
-          "score": "0"
+          "score": "4"
         },
         {
           "name": "Estrela",
@@ -214,20 +214,20 @@
       "league": "Football",
       "name": "Al Wasl at Al Nassr",
       "date": "2026-12-27T16:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Al Nassr",
           "short": "Al Nassr",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/817.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Al Wasl",
           "short": "Al Wasl",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8365.png",
-          "score": "0"
+          "score": "2"
         }
       ],
       "venue": "Al-Awwal Park"
@@ -237,8 +237,8 @@
       "league": "Football",
       "name": "Sint-Truidense at Anderlecht",
       "date": "2026-12-27T12:30Z",
-      "state": "in",
-      "status": "56'",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Anderlecht",
@@ -250,7 +250,7 @@
           "name": "Sint-Truidense",
           "short": "Sint-Truidense",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/936.png",
-          "score": "1"
+          "score": "2"
         }
       ],
       "venue": "Lotto Park"
@@ -260,8 +260,8 @@
       "league": "Football",
       "name": "Lommel SK at Racing Genk",
       "date": "2026-12-27T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Racing Genk",
@@ -273,7 +273,7 @@
           "name": "Lommel SK",
           "short": "Lommel SK",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22269.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Cegeka Arena"
@@ -283,14 +283,14 @@
       "league": "Football",
       "name": "Antwerp at KAA Gent",
       "date": "2026-12-27T17:30Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "50'",
       "teams": [
         {
           "name": "KAA Gent",
           "short": "KAA Gent",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3611.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Antwerp",
@@ -306,8 +306,8 @@
       "league": "Football",
       "name": "Zulte-Waregem at KV Mechelen",
       "date": "2026-12-27T18:15Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "25'",
       "teams": [
         {
           "name": "KV Mechelen",
@@ -352,20 +352,20 @@
       "league": "Football",
       "name": "Vicenza at Arezzo",
       "date": "2026-12-27T14:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Arezzo",
           "short": "Arezzo",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3345.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Vicenza",
           "short": "Vicenza",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/120.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Stadio Città di Arezzo"
@@ -375,8 +375,8 @@
       "league": "Football",
       "name": "Empoli at Catanzaro",
       "date": "2026-12-27T14:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Catanzaro",
@@ -398,20 +398,20 @@
       "league": "Football",
       "name": "Ascoli at Cremonese",
       "date": "2026-12-27T14:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Cremonese",
           "short": "Cremonese",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4050.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Ascoli",
           "short": "Ascoli",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3346.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Stadio Giovanni Zini"
@@ -421,14 +421,14 @@
       "league": "Football",
       "name": "Padova at Mantova",
       "date": "2026-12-27T14:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Mantova",
           "short": "Mantova",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3991.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Padova",
@@ -444,8 +444,8 @@
       "league": "Football",
       "name": "Carrarese at Sudtirol",
       "date": "2026-12-27T14:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Sudtirol",
@@ -457,7 +457,7 @@
           "name": "Carrarese",
           "short": "Carrarese",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3988.png",
-          "score": "0"
+          "score": "3"
         }
       ],
       "venue": "Stadio Druso"
@@ -467,14 +467,14 @@
       "league": "Football",
       "name": "Benevento at Virtus Entella",
       "date": "2026-12-27T14:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Virtus Entella",
           "short": "Virtus Entella",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11137.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Benevento",
@@ -490,14 +490,14 @@
       "league": "Football",
       "name": "Pisa at Cesena",
       "date": "2026-12-27T16:15Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Cesena",
           "short": "Cesena",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3337.png",
-          "score": "0"
+          "score": "2"
         },
         {
           "name": "Pisa",
@@ -513,8 +513,8 @@
       "league": "Football",
       "name": "Hellas Verona at Sampdoria",
       "date": "2026-12-27T18:30Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "9'",
       "teams": [
         {
           "name": "Sampdoria",
