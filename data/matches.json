@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T18:40:45.335254+00:00",
+  "updated_at": "2026-12-27T22:44:53.512615+00:00",
   "count": 23,
   "items": [
     {
@@ -53,20 +53,20 @@
       "league": "Football",
       "name": "Arsenal at Crystal Palace",
       "date": "2026-12-27T19:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Crystal Palace",
           "short": "C Palace",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Arsenal",
           "short": "Arsenal",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Selhurst Park"
@@ -283,14 +283,14 @@
       "league": "Football",
       "name": "Antwerp at KAA Gent",
       "date": "2026-12-27T17:30Z",
-      "state": "in",
-      "status": "50'",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "KAA Gent",
           "short": "KAA Gent",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3611.png",
-          "score": "1"
+          "score": "3"
         },
         {
           "name": "Antwerp",
@@ -306,20 +306,20 @@
       "league": "Football",
       "name": "Zulte-Waregem at KV Mechelen",
       "date": "2026-12-27T18:15Z",
-      "state": "in",
-      "status": "25'",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "KV Mechelen",
           "short": "KV Mechelen",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7879.png",
-          "score": "0"
+          "score": "2"
         },
         {
           "name": "Zulte-Waregem",
           "short": "Zulte-Waregem",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4691.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "AFAS Stadion"
@@ -513,20 +513,20 @@
       "league": "Football",
       "name": "Hellas Verona at Sampdoria",
       "date": "2026-12-27T18:30Z",
-      "state": "in",
-      "status": "9'",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Sampdoria",
           "short": "Sampdoria",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2734.png",
-          "score": "0"
+          "score": "2"
         },
         {
           "name": "Hellas Verona",
           "short": "Verona",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/119.png",
-          "score": "0"
+          "score": "3"
         }
       ],
       "venue": "Stadio Luigi Ferraris"
