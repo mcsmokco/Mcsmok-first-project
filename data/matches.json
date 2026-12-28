@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T02:36:18.198522+00:00",
+  "updated_at": "2026-12-28T10:44:18.872964+00:00",
   "count": 16,
   "items": [
     {
@@ -7,20 +7,20 @@
       "league": "Football",
       "name": "Macarthur FC at Sydney FC",
       "date": "2026-12-28T08:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Sydney FC",
           "short": "Sydney FC",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5327.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Macarthur FC",
           "short": "Macarthur",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19340.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Allianz Stadium"
@@ -30,20 +30,20 @@
       "league": "Football",
       "name": "Canberra United  at Western Sydney ",
       "date": "2026-12-28T06:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Western Sydney ",
           "short": "Western Sydney",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20283.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Canberra United ",
           "short": "Canberra Utd",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20288.png",
-          "score": "0"
+          "score": "2"
         }
       ],
       "venue": "Western Sydney Wanderers Academy"
@@ -118,35 +118,12 @@
       "venue": "Estádio do Dragão"
     },
     {
-      "id": "401942557",
-      "league": "Football",
-      "name": "Club Atlético Morelia at Necaxa",
-      "date": "2026-12-28T20:00Z",
-      "state": "pre",
-      "status": "TBD",
-      "teams": [
-        {
-          "name": "Necaxa",
-          "short": "Necaxa",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/229.png",
-          "score": "0"
-        },
-        {
-          "name": "Club Atlético Morelia",
-          "short": "Morelia",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/221.png",
-          "score": "0"
-        }
-      ],
-      "venue": "Estadio Casa Club"
-    },
-    {
       "id": "401942565",
       "league": "Football",
       "name": "Puebla at Tijuana",
-      "date": "2026-12-28T20:00Z",
+      "date": "2026-12-28T09:00Z",
       "state": "pre",
-      "status": "TBD",
+      "status": "Scheduled",
       "teams": [
         {
           "name": "Tijuana",
@@ -162,6 +139,29 @@
         }
       ],
       "venue": "Estadio Caliente"
+    },
+    {
+      "id": "401942557",
+      "league": "Football",
+      "name": "Club Atlético Morelia at Necaxa",
+      "date": "2026-12-28T16:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Necaxa",
+          "short": "Necaxa",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/229.png",
+          "score": "0"
+        },
+        {
+          "name": "Club Atlético Morelia",
+          "short": "Morelia",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/221.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Estadio Casa Club"
     },
     {
       "id": "401889124",
