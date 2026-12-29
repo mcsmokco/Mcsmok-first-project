@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-29T11:56:20.349692+00:00",
-  "count": 49,
+  "updated_at": "2026-12-29T19:35:37.006864+00:00",
+  "count": 48,
   "items": [
     {
       "id": "401879190",
       "league": "Football",
       "name": "Leeds United at Hull City",
       "date": "2026-12-29T19:30Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "5'",
       "teams": [
         {
           "name": "Hull City",
@@ -30,14 +30,14 @@
       "league": "Football",
       "name": "Brighton & Hove Albion at Tottenham Hotspur",
       "date": "2026-12-29T19:30Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "5'",
       "teams": [
         {
           "name": "Tottenham Hotspur",
           "short": "Spurs",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Brighton & Hove Albion",
@@ -76,8 +76,8 @@
       "league": "Football",
       "name": "Blackburn Rovers at Wrexham",
       "date": "2026-12-29T18:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "78'",
       "teams": [
         {
           "name": "Wrexham",
@@ -89,7 +89,7 @@
           "name": "Blackburn Rovers",
           "short": "Blackburn",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/365.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "STōK Cae Ras"
@@ -398,20 +398,20 @@
       "league": "Football",
       "name": "FC Famalicao at Casa Pia",
       "date": "2026-12-29T18:45Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "HT",
       "teams": [
         {
           "name": "Casa Pia",
           "short": "Casa Pia",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21581.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "FC Famalicao",
           "short": "FC Famalicao",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12698.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Estádio Municipal de Rio Maior"
@@ -444,20 +444,20 @@
       "league": "Football",
       "name": "Operário MS at Londrina",
       "date": "2026-12-29T13:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Londrina",
           "short": "Londrina",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17333.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Operário MS",
           "short": "Operario MS",
           "logo": "",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Estadio VGD"
@@ -483,30 +483,7 @@
           "score": "0"
         }
       ],
-      "venue": ""
-    },
-    {
-      "id": "401952082",
-      "league": "Football",
-      "name": "Club Jaiba Brava at Tigres UANL",
-      "date": "2026-12-29T21:00Z",
-      "state": "pre",
-      "status": "Scheduled",
-      "teams": [
-        {
-          "name": "Tigres UANL",
-          "short": "Tigres",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/232.png",
-          "score": "0"
-        },
-        {
-          "name": "Club Jaiba Brava",
-          "short": "Jaiba Brava",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10131.png",
-          "score": "0"
-        }
-      ],
-      "venue": "Estadio Universitario"
+      "venue": "Campo Municipal Santa Ana"
     },
     {
       "id": "401880037",
@@ -1065,14 +1042,14 @@
       "league": "Football",
       "name": "Solihull Moors at Forest Green Rovers",
       "date": "2026-12-29T19:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "34'",
       "teams": [
         {
           "name": "Forest Green Rovers",
           "short": "Forest Green",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/282.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Solihull Moors",
