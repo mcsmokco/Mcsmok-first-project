@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T03:53:49.508293+00:00",
+  "updated_at": "2027-01-01T12:03:15.949961+00:00",
   "count": 38,
   "items": [
     {
@@ -306,20 +306,20 @@
       "league": "Football",
       "name": "Macarthur FC at Western Sydney Wanderers FC",
       "date": "2027-01-01T08:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Western Sydney Wanderers FC",
           "short": "Western Sydney",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13696.png",
-          "score": "0"
+          "score": "3"
         },
         {
           "name": "Macarthur FC",
           "short": "Macarthur",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19340.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "CommBank Stadium"
@@ -352,20 +352,20 @@
       "league": "Football",
       "name": "Wellington Phoenix at Newcastle Jets ",
       "date": "2027-01-01T06:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Newcastle Jets ",
           "short": "Newcastle Jets ",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20287.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Wellington Phoenix",
           "short": "Wellington",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21133.png",
-          "score": "0"
+          "score": "2"
         }
       ],
       "venue": "Maitland No.1 Sportsground"
