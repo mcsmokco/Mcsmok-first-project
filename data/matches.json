@@ -1,259 +1,880 @@
 {
-  "updated_at": "2026-12-31T23:20:02.408021+00:00",
-  "count": 11,
+  "updated_at": "2027-01-01T03:53:49.508293+00:00",
+  "count": 38,
   "items": [
     {
-      "id": "401892110",
+      "id": "401879182",
       "league": "Football",
-      "name": "Melbourne City FC at Central Coast Mariners FC",
-      "date": "2026-12-31T08:00Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Central Coast Mariners FC",
-          "short": "CC Mariners",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5325.png",
-          "score": "2"
-        },
-        {
-          "name": "Melbourne City FC",
-          "short": "Melbourne C",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11143.png",
-          "score": "5"
-        }
-      ],
-      "venue": "Central Coast Stadium"
-    },
-    {
-      "id": "401892109",
-      "league": "Football",
-      "name": "Adelaide United FC at Auckland FC",
-      "date": "2027-01-01T04:00Z",
+      "name": "Everton at Leeds United",
+      "date": "2027-01-01T20:00Z",
       "state": "pre",
       "status": "Scheduled",
       "teams": [
         {
-          "name": "Auckland FC",
-          "short": "Auckland",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22344.png",
+          "name": "Leeds United",
+          "short": "Leeds",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
           "score": "0"
         },
         {
-          "name": "Adelaide United FC",
-          "short": "Adelaide Utd",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5321.png",
+          "name": "Everton",
+          "short": "Everton",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
           "score": "0"
         }
       ],
-      "venue": "Go Media Stadium"
+      "venue": "Elland Road"
     },
     {
-      "id": "401913210",
+      "id": "401879660",
       "league": "Football",
-      "name": "Melbourne City at Central Coast Mariners",
-      "date": "2026-12-31T05:15Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Central Coast Mariners",
-          "short": "CC Mariners",
-          "logo": "",
-          "score": "0"
-        },
-        {
-          "name": "Melbourne City",
-          "short": "Melbourne C",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20280.png",
-          "score": "1"
-        }
-      ],
-      "venue": "Central Coast Stadium"
-    },
-    {
-      "id": "401900844",
-      "league": "Football",
-      "name": "Al Fayha at Al Ettifaq",
-      "date": "2026-12-31T13:10Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Al Ettifaq",
-          "short": "Al Ettifaq",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8363.png",
-          "score": "2"
-        },
-        {
-          "name": "Al Fayha",
-          "short": "Al Fayha",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21827.png",
-          "score": "1"
-        }
-      ],
-      "venue": "Prince Mohammed Bin Fahd Stadium"
-    },
-    {
-      "id": "401900842",
-      "league": "Football",
-      "name": "Al Hazem at Al Kholood",
-      "date": "2026-12-31T15:10Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Al Kholood",
-          "short": "Al Kholood",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22028.png",
-          "score": "1"
-        },
-        {
-          "name": "Al Hazem",
-          "short": "Al Hazem",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21964.png",
-          "score": "3"
-        }
-      ],
-      "venue": "Al-Hazm Club Stadium"
-    },
-    {
-      "id": "401900843",
-      "league": "Football",
-      "name": "Al Taawoun at Al Ittihad",
-      "date": "2026-12-31T17:00Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Al Ittihad",
-          "short": "Al Ittihad",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png",
-          "score": "2"
-        },
-        {
-          "name": "Al Taawoun",
-          "short": "Al Taawoun",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18459.png",
-          "score": "2"
-        }
-      ],
-      "venue": "Prince Abdullah Al-Faisal Stadium"
-    },
-    {
-      "id": "401931826",
-      "league": "Football",
-      "name": "Estrela at Felgueiras 1932",
-      "date": "2026-12-31T11:00Z",
-      "state": "post",
-      "status": "FT",
-      "teams": [
-        {
-          "name": "Felgueiras 1932",
-          "short": "Felgueiras",
-          "logo": "",
-          "score": "2"
-        },
-        {
-          "name": "Estrela",
-          "short": "Estrela",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21610.png",
-          "score": "0"
-        }
-      ],
-      "venue": "Estádio Dr. Machado de Matos"
-    },
-    {
-      "id": "401942566",
-      "league": "Football",
-      "name": "Puebla at Atlante",
-      "date": "2026-12-31T15:00Z",
+      "name": "Wolverhampton Wanderers at Millwall",
+      "date": "2027-01-01T12:30Z",
       "state": "pre",
       "status": "Scheduled",
       "teams": [
         {
-          "name": "Atlante",
-          "short": "Atlante",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/226.png",
+          "name": "Millwall",
+          "short": "Millwall",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/391.png",
           "score": "0"
         },
         {
-          "name": "Puebla",
-          "short": "Puebla",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/231.png",
+          "name": "Wolverhampton Wanderers",
+          "short": "Wolves",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/380.png",
           "score": "0"
         }
       ],
-      "venue": "CAR Atlante Cancha 1"
+      "venue": "The Den"
     },
     {
-      "id": "401942559",
+      "id": "401879665",
       "league": "Football",
-      "name": "Correcaminos UAT at Atlético de San Luis",
-      "date": "2026-12-31T15:00Z",
-      "state": "post",
-      "status": "Canceled",
+      "name": "Portsmouth at Birmingham City",
+      "date": "2027-01-01T15:00Z",
+      "state": "pre",
+      "status": "Scheduled",
       "teams": [
         {
-          "name": "Atlético de San Luis",
-          "short": "Atl. San Luis",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/15720.png",
+          "name": "Birmingham City",
+          "short": "Birmingham",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/392.png",
           "score": "0"
         },
         {
-          "name": "Correcaminos UAT",
-          "short": "Correcaminos",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8931.png",
+          "name": "Portsmouth",
+          "short": "Portsmouth",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/385.png",
           "score": "0"
         }
       ],
-      "venue": "Estadio Libertad Financiera"
+      "venue": "St. Andrew's Stadium"
     },
     {
-      "id": "401956652",
+      "id": "401879664",
       "league": "Football",
-      "name": "Tapatío at León",
-      "date": "2026-12-31T15:00Z",
-      "state": "post",
-      "status": "Canceled",
+      "name": "West Ham United at Bristol City",
+      "date": "2027-01-01T15:00Z",
+      "state": "pre",
+      "status": "Scheduled",
       "teams": [
         {
-          "name": "León",
-          "short": "León",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/228.png",
+          "name": "Bristol City",
+          "short": "Bristol City",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/333.png",
           "score": "0"
         },
         {
-          "name": "Tapatío",
-          "short": "Tapatío",
-          "logo": "",
+          "name": "West Ham United",
+          "short": "West Ham",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
           "score": "0"
         }
       ],
-      "venue": "Estadio León"
+      "venue": "Ashton Gate"
     },
     {
-      "id": "401942535",
+      "id": "401879662",
       "league": "Football",
-      "name": "Necaxa at Querétaro",
-      "date": "2026-12-31T15:00Z",
-      "state": "post",
-      "status": "Canceled",
+      "name": "Blackburn Rovers at Derby County",
+      "date": "2027-01-01T15:00Z",
+      "state": "pre",
+      "status": "Scheduled",
       "teams": [
         {
-          "name": "Querétaro",
-          "short": "Queretaro",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/222.png",
+          "name": "Derby County",
+          "short": "Derby",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/374.png",
           "score": "0"
         },
         {
-          "name": "Necaxa",
-          "short": "Necaxa",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/229.png",
+          "name": "Blackburn Rovers",
+          "short": "Blackburn",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/365.png",
           "score": "0"
         }
       ],
-      "venue": "Estadio Corregidora"
+      "venue": "Pride Park"
+    },
+    {
+      "id": "401879661",
+      "league": "Football",
+      "name": "Preston North End at Middlesbrough",
+      "date": "2027-01-01T15:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Middlesbrough",
+          "short": "Boro",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/369.png",
+          "score": "0"
+        },
+        {
+          "name": "Preston North End",
+          "short": "Preston",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/394.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Riverside Stadium"
+    },
+    {
+      "id": "401879659",
+      "league": "Football",
+      "name": "Lincoln City at Norwich City",
+      "date": "2027-01-01T15:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Norwich City",
+          "short": "Norwich City",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/381.png",
+          "score": "0"
+        },
+        {
+          "name": "Lincoln City",
+          "short": "Lincoln City",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/314.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Carrow Road"
+    },
+    {
+      "id": "401879658",
+      "league": "Football",
+      "name": "Cardiff City at Southampton",
+      "date": "2027-01-01T15:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Southampton",
+          "short": "Southampton",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/376.png",
+          "score": "0"
+        },
+        {
+          "name": "Cardiff City",
+          "short": "Cardiff",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/347.png",
+          "score": "0"
+        }
+      ],
+      "venue": "St. Mary's Stadium"
+    },
+    {
+      "id": "401879657",
+      "league": "Football",
+      "name": "Charlton Athletic at Swansea City",
+      "date": "2027-01-01T15:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Swansea City",
+          "short": "Swansea",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/318.png",
+          "score": "0"
+        },
+        {
+          "name": "Charlton Athletic",
+          "short": "Charlton",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/372.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Swansea.com Stadium"
+    },
+    {
+      "id": "401880562",
+      "league": "Football",
+      "name": "Queens Park Rangers at Watford",
+      "date": "2027-01-01T15:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Watford",
+          "short": "Watford",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/395.png",
+          "score": "0"
+        },
+        {
+          "name": "Queens Park Rangers",
+          "short": "QPR",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/334.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Vicarage Road"
+    },
+    {
+      "id": "401880563",
+      "league": "Football",
+      "name": "Stoke City at West Bromwich Albion",
+      "date": "2027-01-01T15:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "West Bromwich Albion",
+          "short": "West Brom",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/383.png",
+          "score": "0"
+        },
+        {
+          "name": "Stoke City",
+          "short": "Stoke",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/336.png",
+          "score": "0"
+        }
+      ],
+      "venue": "The Hawthorns"
+    },
+    {
+      "id": "401880564",
+      "league": "Football",
+      "name": "Bolton Wanderers at Wrexham",
+      "date": "2027-01-01T15:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Wrexham",
+          "short": "Wrexham",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/352.png",
+          "score": "0"
+        },
+        {
+          "name": "Bolton Wanderers",
+          "short": "Bolton",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/358.png",
+          "score": "0"
+        }
+      ],
+      "venue": "STōK Cae Ras"
+    },
+    {
+      "id": "401879663",
+      "league": "Football",
+      "name": "Sheffield United at Burnley",
+      "date": "2027-01-01T17:30Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Burnley",
+          "short": "Burnley",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/379.png",
+          "score": "0"
+        },
+        {
+          "name": "Sheffield United",
+          "short": "Sheffield Utd",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/398.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Turf Moor"
+    },
+    {
+      "id": "401892108",
+      "league": "Football",
+      "name": "Macarthur FC at Western Sydney Wanderers FC",
+      "date": "2027-01-01T08:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Western Sydney Wanderers FC",
+          "short": "Western Sydney",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13696.png",
+          "score": "0"
+        },
+        {
+          "name": "Macarthur FC",
+          "short": "Macarthur",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19340.png",
+          "score": "0"
+        }
+      ],
+      "venue": "CommBank Stadium"
+    },
+    {
+      "id": "401892107",
+      "league": "Football",
+      "name": "Newcastle Jets at Wellington Phoenix",
+      "date": "2027-01-02T04:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Wellington Phoenix",
+          "short": "Wellington",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8352.png",
+          "score": "0"
+        },
+        {
+          "name": "Newcastle Jets",
+          "short": "Newcastle Jets",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5323.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Sky Stadium"
+    },
+    {
+      "id": "401913209",
+      "league": "Football",
+      "name": "Wellington Phoenix at Newcastle Jets ",
+      "date": "2027-01-01T06:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Newcastle Jets ",
+          "short": "Newcastle Jets ",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20287.png",
+          "score": "0"
+        },
+        {
+          "name": "Wellington Phoenix",
+          "short": "Wellington",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21133.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Maitland No.1 Sportsground"
+    },
+    {
+      "id": "401900845",
+      "league": "Football",
+      "name": "Al Fateh at Abha",
+      "date": "2027-01-01T12:50Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Abha",
+          "short": "Abha",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21833.png",
+          "score": "0"
+        },
+        {
+          "name": "Al Fateh",
+          "short": "Al Fateh",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13033.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Prince Sultan bin Abdulaziz Sports City Stadium"
+    },
+    {
+      "id": "401900838",
+      "league": "Football",
+      "name": "Al Ahli at Neom SC",
+      "date": "2027-01-01T14:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Neom SC",
+          "short": "Neom SC",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/130899.png",
+          "score": "0"
+        },
+        {
+          "name": "Al Ahli",
+          "short": "Al Ahli",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8346.png",
+          "score": "0"
+        }
+      ],
+      "venue": "King Khalid Sport City Stadium"
+    },
+    {
+      "id": "401900840",
+      "league": "Football",
+      "name": "Al Hilal at Al Nassr",
+      "date": "2027-01-01T16:30Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Al Nassr",
+          "short": "Al Nassr",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/817.png",
+          "score": "0"
+        },
+        {
+          "name": "Al Hilal",
+          "short": "Al Hilal",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Al-Awwal Park"
+    },
+    {
+      "id": "401880025",
+      "league": "Football",
+      "name": "Peterborough United at AFC Wimbledon",
+      "date": "2027-01-01T15:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "AFC Wimbledon",
+          "short": "Wimbledon",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3802.png",
+          "score": "0"
+        },
+        {
+          "name": "Peterborough United",
+          "short": "Peterborough",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/342.png",
+          "score": "0"
+        }
+      ],
+      "venue": "The Cherry Red Records Stadium"
+    },
+    {
+      "id": "401880024",
+      "league": "Football",
+      "name": "Notts County at Barnsley",
+      "date": "2027-01-01T15:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Barnsley",
+          "short": "Barnsley",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/397.png",
+          "score": "0"
+        },
+        {
+          "name": "Notts County",
+          "short": "Notts County",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/340.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Oakwell"
+    },
+    {
+      "id": "401880023",
+      "league": "Football",
+      "name": "Doncaster Rovers at Blackpool",
+      "date": "2027-01-01T15:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Blackpool",
+          "short": "Blackpool",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/346.png",
+          "score": "0"
+        },
+        {
+          "name": "Doncaster Rovers",
+          "short": "Doncaster",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/279.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Bloomfield Road"
+    },
+    {
+      "id": "401880022",
+      "league": "Football",
+      "name": "Stevenage at Bromley",
+      "date": "2027-01-01T15:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Bromley",
+          "short": "Bromley",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3129.png",
+          "score": "0"
+        },
+        {
+          "name": "Stevenage",
+          "short": "Stevenage",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/285.png",
+          "score": "0"
+        }
+      ],
+      "venue": "RELOC8 EM Community Stadium"
+    },
+    {
+      "id": "401880020",
+      "league": "Football",
+      "name": "Oxford United at Leyton Orient",
+      "date": "2027-01-01T15:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Leyton Orient",
+          "short": "Leyton Orient",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/309.png",
+          "score": "0"
+        },
+        {
+          "name": "Oxford United",
+          "short": "Oxford Utd",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/311.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Gaughan Group Stadium"
+    },
+    {
+      "id": "401880018",
+      "league": "Football",
+      "name": "Milton Keynes Dons at Reading",
+      "date": "2027-01-01T15:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Reading",
+          "short": "Reading",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/338.png",
+          "score": "0"
+        },
+        {
+          "name": "Milton Keynes Dons",
+          "short": "MK Dons",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/390.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Madejski Stadium"
+    },
+    {
+      "id": "401880017",
+      "league": "Football",
+      "name": "Huddersfield Town at Sheffield Wednesday",
+      "date": "2027-01-01T15:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Sheffield Wednesday",
+          "short": "Sheffield Wed",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/399.png",
+          "score": "0"
+        },
+        {
+          "name": "Huddersfield Town",
+          "short": "Huddersfield",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/335.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Hillsborough"
+    },
+    {
+      "id": "401880015",
+      "league": "Football",
+      "name": "Bradford City at Wigan Athletic",
+      "date": "2027-01-01T15:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Wigan Athletic",
+          "short": "Wigan",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/350.png",
+          "score": "0"
+        },
+        {
+          "name": "Bradford City",
+          "short": "Bradford",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/387.png",
+          "score": "0"
+        }
+      ],
+      "venue": "DW Stadium"
+    },
+    {
+      "id": "401880014",
+      "league": "Football",
+      "name": "Leicester City at Wycombe Wanderers",
+      "date": "2027-01-01T15:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Wycombe Wanderers",
+          "short": "Wycombe",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/344.png",
+          "score": "0"
+        },
+        {
+          "name": "Leicester City",
+          "short": "Leicester",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/375.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Adams Park"
+    },
+    {
+      "id": "401880676",
+      "league": "Football",
+      "name": "Shrewsbury Town at Accrington Stanley",
+      "date": "2027-01-01T15:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Accrington Stanley",
+          "short": "Accrington",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2731.png",
+          "score": "0"
+        },
+        {
+          "name": "Shrewsbury Town",
+          "short": "Shrewsbury",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/302.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Wham Stadium"
+    },
+    {
+      "id": "401880675",
+      "league": "Football",
+      "name": "Rotherham United at Colchester United",
+      "date": "2027-01-01T15:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Colchester United",
+          "short": "Colchester",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/339.png",
+          "score": "0"
+        },
+        {
+          "name": "Rotherham United",
+          "short": "Rotherham",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/402.png",
+          "score": "0"
+        }
+      ],
+      "venue": "JobServe Community Stadium"
+    },
+    {
+      "id": "401880674",
+      "league": "Football",
+      "name": "Oldham Athletic at Crewe Alexandra",
+      "date": "2027-01-01T15:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Crewe Alexandra",
+          "short": "Crewe",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/396.png",
+          "score": "0"
+        },
+        {
+          "name": "Oldham Athletic",
+          "short": "Oldham",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/332.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Mornflake Stadium"
+    },
+    {
+      "id": "401880672",
+      "league": "Football",
+      "name": "Tranmere Rovers at Grimsby Town",
+      "date": "2027-01-01T15:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Grimsby Town",
+          "short": "Grimsby",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/386.png",
+          "score": "0"
+        },
+        {
+          "name": "Tranmere Rovers",
+          "short": "Tranmere",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/345.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Blundell Park"
+    },
+    {
+      "id": "401880671",
+      "league": "Football",
+      "name": "Barnet at Newport County",
+      "date": "2027-01-01T15:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Newport County",
+          "short": "Newport",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/635.png",
+          "score": "0"
+        },
+        {
+          "name": "Barnet",
+          "short": "Barnet",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/280.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Rodney Parade"
+    },
+    {
+      "id": "401880669",
+      "league": "Football",
+      "name": "Fleetwood Town at Port Vale",
+      "date": "2027-01-01T15:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Port Vale",
+          "short": "Port Vale",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/348.png",
+          "score": "0"
+        },
+        {
+          "name": "Fleetwood Town",
+          "short": "Fleetwood Town",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3891.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Vale Park"
+    },
+    {
+      "id": "401880668",
+      "league": "Football",
+      "name": "Chesterfield at Rochdale",
+      "date": "2027-01-01T15:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Rochdale",
+          "short": "Rochdale",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/303.png",
+          "score": "0"
+        },
+        {
+          "name": "Chesterfield",
+          "short": "Chesterfield",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/343.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Crown Oil Arena"
+    },
+    {
+      "id": "401880667",
+      "league": "Football",
+      "name": "Crawley Town at Swindon Town",
+      "date": "2027-01-01T15:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Swindon Town",
+          "short": "Swindon",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/341.png",
+          "score": "0"
+        },
+        {
+          "name": "Crawley Town",
+          "short": "Crawley",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2594.png",
+          "score": "0"
+        }
+      ],
+      "venue": "The County Ground"
+    },
+    {
+      "id": "401880666",
+      "league": "Football",
+      "name": "Cheltenham Town at Walsall",
+      "date": "2027-01-01T15:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "Walsall",
+          "short": "Walsall",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/401.png",
+          "score": "0"
+        },
+        {
+          "name": "Cheltenham Town",
+          "short": "Cheltenham",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/320.png",
+          "score": "0"
+        }
+      ],
+      "venue": "Bescot Stadium"
+    },
+    {
+      "id": "401880665",
+      "league": "Football",
+      "name": "Salford City at York City",
+      "date": "2027-01-01T15:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "teams": [
+        {
+          "name": "York City",
+          "short": "York City",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/315.png",
+          "score": "0"
+        },
+        {
+          "name": "Salford City",
+          "short": "Salford City",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4703.png",
+          "score": "0"
+        }
+      ],
+      "venue": "LNER Community Stadium"
     }
   ]
 }
