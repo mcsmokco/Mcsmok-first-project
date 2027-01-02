@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T01:25:15.937252+00:00",
+  "updated_at": "2027-01-02T08:01:34.516312+00:00",
   "count": 67,
   "items": [
     {
@@ -375,8 +375,8 @@
       "league": "Football",
       "name": "Jordan at Saudi Arabia",
       "date": "2027-01-02T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "Canceled",
       "teams": [
         {
           "name": "Saudi Arabia",
@@ -628,20 +628,20 @@
       "league": "Football",
       "name": "Brisbane Roar at Sydney FC ",
       "date": "2027-01-02T05:50Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Sydney FC ",
           "short": "Sydney FC",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20285.png",
-          "score": "0"
+          "score": "1"
         },
         {
           "name": "Brisbane Roar",
           "short": "Brisbane",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20281.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Allianz Stadium"
@@ -651,14 +651,14 @@
       "league": "Football",
       "name": "Melbourne Victory  at Canberra United ",
       "date": "2027-01-02T06:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "teams": [
         {
           "name": "Canberra United ",
           "short": "Canberra Utd",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20288.png",
-          "score": "0"
+          "score": "2"
         },
         {
           "name": "Melbourne Victory ",
@@ -674,8 +674,8 @@
       "league": "Football",
       "name": "Adelaide United  at Western Sydney ",
       "date": "2027-01-02T07:00Z",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "in",
+      "status": "HT",
       "teams": [
         {
           "name": "Western Sydney ",
@@ -687,7 +687,7 @@
           "name": "Adelaide United ",
           "short": "Adelaide Utd",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20286.png",
-          "score": "0"
+          "score": "1"
         }
       ],
       "venue": "Western Sydney Wanderers Academy"
